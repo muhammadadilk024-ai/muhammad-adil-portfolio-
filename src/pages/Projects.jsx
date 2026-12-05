@@ -18,7 +18,7 @@ export const meta = {
   title: 'Projects & Case Studies: Laravel, WordPress, Flutter | Muhammad Adil',
   ogTitle: 'Projects and case studies by Muhammad Adil',
   description:
-    `${ProjectCount} live client projects and three case studies by Muhammad Adil: Laravel lead generation and ecommerce sites, bilingual WordPress platforms and KnowWhere, a Flutter voice app built with Gemini Live.`,
+    `${ProjectCount} live client projects and three case studies by Muhammad Adil: Laravel, ecommerce, bilingual WordPress and a Flutter voice app.`,
   schema: graph(
     webPage({ path, name: 'Projects and case studies by Muhammad Adil', description: 'Live client projects and case studies: Laravel, WordPress, WooCommerce and Flutter work by Muhammad Adil.', type: 'CollectionPage' }),
     itemList(

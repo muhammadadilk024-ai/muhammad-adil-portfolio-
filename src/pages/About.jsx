@@ -17,7 +17,7 @@ export const meta = {
   title: 'About Muhammad Adil | Self Taught Full Stack Developer in Canada',
   ogTitle: 'About Muhammad Adil',
   description:
-    'Who Muhammad Adil is: a self taught full stack and AI developer in Canada, developer at Tech Joint Solution in Calgary since 2024, founder of Aatox, building since 2021. Background, timeline, stack and profiles.',
+    'Self taught full stack and AI developer in Canada, at Tech Joint Solution in Calgary since 2024 and founder of Aatox. Timeline, stack, profiles.',
   ogType: 'profile',
   schema: graph(
     webPage({
