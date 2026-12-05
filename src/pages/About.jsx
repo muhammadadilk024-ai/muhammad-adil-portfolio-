@@ -126,6 +126,23 @@ function AboutPage() {
         </div>
       </section>
 
+      <section className="section pt-0">
+        <div className="container-x">
+          <div className="sheet sheet-sky p-6 sm:p-8" data-reveal>
+            <p className="hand text-xl text-leaf">not the only Muhammad Adil</p>
+            <p className="mt-2 max-w-2xl text-base text-ink/85">
+              There are other developers with this name. I am the one in Canada: developer at Tech Joint Solution in Calgary,
+              founder of Aatox, and the person who built KnowWhere.
+            </p>
+            <p className="mt-4 flex flex-wrap gap-x-5 gap-y-2 text-base">
+              <a className="link-inline" href="/projects/">See ten live client sites</a>
+              <a className="link-inline" href="/services/">What I can build for you</a>
+              <a className="link-inline" href="/contact/">Start a project</a>
+            </p>
+          </div>
+        </div>
+      </section>
+
       <section className="section border-t border-line">
         <div className="container-x grid gap-10 lg:grid-cols-12">
           <div className="lg:col-span-4">
