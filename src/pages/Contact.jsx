@@ -17,7 +17,7 @@ export const meta = {
   title: 'Contact Muhammad Adil | Hire a Full Stack Developer (Remote, Canada)',
   ogTitle: 'Contact Muhammad Adil',
   description:
-    'Email, phone and a short form to reach Muhammad Adil, full stack and AI developer in Canada, for client projects, contracts and remote roles. Replies within one business day.',
+    'Email, phone and a short form to reach Muhammad Adil, full stack and AI developer in Canada. Replies within one business day.',
   schema: graph(
     webPage({ path, name: 'Contact Muhammad Adil', description: 'How to reach Muhammad Adil for client projects, contracts and remote roles.', type: 'ContactPage' }),
     person(),

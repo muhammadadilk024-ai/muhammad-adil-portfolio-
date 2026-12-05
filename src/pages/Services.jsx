@@ -19,7 +19,7 @@ export const meta = {
   title: 'Web, Mobile & AI Development Services | Muhammad Adil',
   ogTitle: 'Web, mobile and AI development services',
   description:
-    'Custom Laravel and WordPress platforms, AI apps and agents, Flutter mobile apps, ecommerce stores and technical SEO, built end to end by one developer in Canada. Fixed quotes, your hosting, your code.',
+    'Custom Laravel and WordPress platforms, AI apps, Flutter apps and ecommerce stores, built end to end by one developer in Canada. Fixed quotes.',
   schema: graph(
     webPage({ path, name: 'Web, mobile and AI development services by Muhammad Adil', description: 'Services offered by Muhammad Adil: custom web platforms, AI apps and agents, mobile apps, ecommerce stores, SEO and performance.' }),
     professionalService(services),

@@ -9,7 +9,7 @@ export const caseStudies = [
     kicker: 'Own product, AI and mobile, live on Google Play',
     title: 'KnowWhere Case Study: Voice First Memory App (Flutter, Gemini Live)',
     description:
-      'How Muhammad Adil built KnowWhere, a voice first memory app now on Google Play: a Flutter and Kotlin app, an encrypted local database, a Cloudflare Worker backend and real time Gemini Live conversation.',
+      'KnowWhere: a voice first memory app on Google Play, built in Flutter and Kotlin with Gemini Live and an encrypted local database.',
     h1: 'KnowWhere: a voice first memory app that remembers where you put things',
     status: 'Live on Google Play, free for Android',
     storeUrl: site.knowwherePlay,
@@ -84,7 +84,7 @@ export const caseStudies = [
     kicker: 'Client work, Laravel, local SEO',
     title: 'BC Scrap Cars Case Study: Laravel Lead Generation Site with 12 City Pages',
     description:
-      'How Muhammad Adil built bcscrapcars.com as the solo developer at Tech Joint Solution: Laravel, a multistep quote form, 12 city landing pages and FAQ and city structured data for local search.',
+      'bcscrapcars.com by Muhammad Adil: Laravel, a multistep quote form, 12 city landing pages and local search structured data.',
     h1: 'BC Scrap Cars: turning local junk car searches into quote requests',
     status: 'Live',
     url: 'https://bcscrapcars.com/',
@@ -122,7 +122,7 @@ export const caseStudies = [
     kicker: 'Client work, WordPress, two languages',
     title: 'SB TraWorld Case Study: Bilingual WordPress Travel Platform',
     description:
-      'How Muhammad Adil designed and built sb-traworld.com: brand identity, a custom WordPress build with custom plugins, and a full English and German experience for Hajj, Umrah and travel packages.',
+      'sb-traworld.com by Muhammad Adil: brand identity, a custom WordPress build and a full English and German booking path.',
     h1: 'SB TraWorld: one clear booking path in English and German',
     status: 'Live',
     url: 'https://sb-traworld.com/',

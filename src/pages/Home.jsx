@@ -20,7 +20,7 @@ export const meta = {
   title: 'Muhammad Adil | Full Stack & AI Developer in Canada (Remote)',
   ogTitle: 'Muhammad Adil, full stack and AI developer in Canada',
   description:
-    'Full stack and AI developer in Canada with five years of experience: Laravel and WordPress platforms, online stores, Flutter apps and AI assistants, 20+ client projects shipped. Open to new client work and remote roles in Canada and the US.',
+    'Muhammad Adil: full stack and AI developer in Canada. Laravel, WordPress, Flutter and AI builds, 20+ client projects shipped.',
   ogType: 'profile',
   schema: graph(
     webPage({
