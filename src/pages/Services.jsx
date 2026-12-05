@@ -16,10 +16,10 @@ const crumbs = [
 
 export const meta = {
   path,
-  title: 'Web, Mobile & AI Development Services | Muhammad Adil',
-  ogTitle: 'Web, mobile and AI development services',
+  title: 'Hire a Laravel or Flutter Developer in Canada | Muhammad Adil',
+  ogTitle: 'Hire a Laravel, WordPress or Flutter developer in Canada',
   description:
-    'Custom Laravel and WordPress platforms, AI apps, Flutter apps and ecommerce stores, built end to end by one developer in Canada. Fixed quotes.',
+    'Hire Muhammad Adil directly: Laravel and WordPress platforms, Flutter apps and AI features, built end to end. Fixed quote, your hosting, reply in a day.',
   schema: graph(
     webPage({ path, name: 'Web, mobile and AI development services by Muhammad Adil', description: 'Services offered by Muhammad Adil: custom web platforms, AI apps and agents, mobile apps, ecommerce stores, SEO and performance.' }),
     professionalService(services),
@@ -31,6 +31,21 @@ export const meta = {
   ),
 }
 
+const hireAnswers = [
+  {
+    q: 'Who will do the work?',
+    a: 'I will. There is no agency handoff: the person who quotes your project is the person who builds and launches it.',
+  },
+  {
+    q: 'What will it cost?',
+    a: 'A fixed quote for a defined scope, agreed before any work starts, or an hourly rate for ongoing work. The first call is free.',
+  },
+  {
+    q: 'How do we start?',
+    a: 'Send a few lines, a link to your current site if you have one, a rough budget and a date. You get a reply within one business day.',
+  },
+]
+
 const isExternal = (href) => href.startsWith('http')
 
 function ServicesPage() {
@@ -38,13 +53,27 @@ function ServicesPage() {
     <Layout current={path}>
       <PageHeader
         crumbs={crumbs}
-        eyebrow="what I can build for you"
-        title="Websites, stores, apps and AI, built end to end"
-        lead="Five things I do well, each backed by a project you can open. Fixed quotes for a defined scope, hourly for ongoing work, and everything delivered to your own hosting."
+        eyebrow="hire a developer, not an agency"
+        title="Hire a Laravel, WordPress or Flutter developer in Canada"
+        lead="You work with one person from the first call to launch. A fixed quote before work starts, your hosting and your code at the end, and live sites you can open before you decide."
         note="first call is free"
       />
 
       <section className="section pt-0">
+        <div className="container-x">
+          <SectionHeading eyebrow="before you hire" title="Three questions worth asking first" intro="Short answers, so you can decide without booking a call." />
+          <div className="mt-8 grid gap-5 md:grid-cols-3">
+            {hireAnswers.map((item, index) => (
+              <article key={item.q} className="sheet p-6 sm:p-8" data-reveal style={{ '--d': `${index * 80}ms` }}>
+                <h2 className="text-xl sm:text-2xl">{item.q}</h2>
+                <p className="mt-3 text-base text-mute">{item.a}</p>
+              </article>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="section">
         <div className="container-x space-y-6">
           {services.map((service, index) => (
             <article key={service.slug} id={service.slug} className="sheet scroll-mt-24 grid gap-8 p-6 sm:p-8 lg:grid-cols-12 lg:p-10" data-reveal style={{ '--d': `${(index % 2) * 80}ms` }}>
@@ -52,7 +81,7 @@ function ServicesPage() {
                 <span className="grid h-12 w-12 place-items-center rounded-2xl bg-sky text-ink">
                   <Icon name={service.icon} className="h-6 w-6" />
                 </span>
-                <h2 className="mt-6 text-2xl sm:text-3xl">{service.title}</h2>
+                <h2 className="mt-6 text-2xl sm:text-3xl">{service.question || service.title}</h2>
                 <p className="mt-3 text-lg font-semibold text-ink">{service.benefit}</p>
                 <p className="mt-3 text-base text-mute">{service.detail}</p>
                 <p className="mt-4 text-sm text-mute">

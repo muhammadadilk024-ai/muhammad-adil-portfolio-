@@ -3,6 +3,7 @@ export const services = [
     slug: 'web-platforms',
     icon: 'code',
     title: 'Custom web platforms',
+    question: 'Need a custom website or web platform?',
     benefit: 'A site built around how your business works, not a template.',
     detail:
       'Laravel applications and WordPress sites with custom coded plugins: user roles, multilingual content, listings, quote forms and integrations with the tools you already use.',
@@ -24,6 +25,7 @@ export const services = [
     slug: 'ai-apps',
     icon: 'sparkle',
     title: 'AI apps and agents',
+    question: 'Need an AI feature or assistant in your product?',
     benefit: 'AI that is wired into your product and your data, with the keys kept safe.',
     detail:
       'Assistants, agents and voice features built on LLM APIs, connected to real workflows, with a backend that keeps API keys off the client and automation that saves actual hours.',
@@ -41,6 +43,7 @@ export const services = [
     slug: 'mobile-apps',
     icon: 'device-mobile',
     title: 'Mobile apps',
+    question: 'Need a Flutter app for iOS and Android?',
     benefit: 'One Flutter codebase for iOS and Android, with native depth where it matters.',
     detail:
       'Cross platform apps built with Flutter, with native Android integration such as widgets, Quick Settings tiles and background services, plus encrypted local storage and reliable API connections.',
@@ -58,6 +61,7 @@ export const services = [
     slug: 'ecommerce',
     icon: 'storefront',
     title: 'Ecommerce stores',
+    question: 'Need an online store that is easy to run?',
     benefit: 'A store that is easy to buy from and easy to run.',
     detail:
       'WooCommerce, Shopify and Laravel stores with organised catalogues, secure payments, customer accounts, custom theme work and a checkout that works on every phone.',
@@ -78,6 +82,7 @@ export const services = [
     slug: 'seo-performance',
     icon: 'gauge',
     title: 'SEO and performance',
+    question: 'Need your site to load fast and rank better?',
     benefit: 'A site that loads fast and can actually be found.',
     detail:
       'Technical SEO, structured data, Core Web Vitals and speed work, so the site you paid for is crawlable, quick and ready to rank, with clean code behind it.',
