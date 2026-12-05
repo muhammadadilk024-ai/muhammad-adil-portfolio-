@@ -8,10 +8,11 @@ export function buildHead(meta) {
   const url = `${site.url}${meta.path}`
   const image = `${site.url}${meta.image || site.ogImage}`
   const jsonld = JSON.stringify(meta.schema).replace(/</g, '\u003c')
+  const canonical = meta.canonical === false ? [] : [`<link rel="canonical" href="${url}" />`]
   const tags = [
     `<title>${esc(meta.title)}</title>`,
     `<meta name="description" content="${esc(meta.description)}" />`,
-    `<link rel="canonical" href="${url}" />`,
+    ...canonical,
     `<meta name="robots" content="${meta.robots || 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1'}" />`,
     `<meta name="author" content="${esc(site.name)}" />`,
     `<meta property="og:type" content="${meta.ogType || 'website'}" />`,

@@ -4,6 +4,7 @@ import services from './Services.jsx'
 import projects from './Projects.jsx'
 import contact from './Contact.jsx'
 import privacy from './Privacy.jsx'
+import hireLaravel from './HireLaravel.jsx'
 import { caseStudyPages } from './CaseStudy.jsx'
 
 /** Every prerendered route, keyed by path. */
@@ -14,5 +15,6 @@ export const pages = {
   '/projects/': projects,
   ...caseStudyPages,
   '/contact/': contact,
+  '/hire-laravel-developer-canada/': hireLaravel,
   '/privacy/': privacy,
 }

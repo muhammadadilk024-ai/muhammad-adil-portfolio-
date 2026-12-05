@@ -32,7 +32,8 @@ export function person() {
       'AI agents', 'LLM API integration', 'Voice AI', 'Gemini API', 'Supabase', 'Cloudflare Workers',
       'Technical SEO', 'Local SEO', 'Core Web Vitals',
     ],
-    sameAs: [site.linkedin, site.github, site.aatoxAbout],
+    disambiguatingDescription: 'Full stack and AI developer in Canada; developer at Tech Joint Solution in Calgary and founder of Aatox. Not the developer of the same name in Pakistan, Australia or the United States.',
+    sameAs: [site.linkedin, site.github, site.aatoxAbout, site.knowwherePlay],
   }
 }
 

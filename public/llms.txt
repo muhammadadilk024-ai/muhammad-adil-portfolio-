@@ -13,6 +13,7 @@ Contact: adil@muhammadadil.cloud
 - [BC Scrap Cars case study](https://muhammadadil.cloud/projects/bc-scrap-cars/): Laravel lead generation site with 12 city pages and structured data
 - [SB TraWorld case study](https://muhammadadil.cloud/projects/sb-traworld/): bilingual (English and German) WordPress travel platform
 - [Services](https://muhammadadil.cloud/services/): custom web platforms, AI apps and agents, mobile apps, ecommerce, SEO and performance
+- [Hire a Laravel developer in Canada](https://muhammadadil.cloud/hire-laravel-developer-canada/): what a Laravel build includes, the BC Scrap Cars proof, how a project runs, FAQ and contact
 - [About](https://muhammadadil.cloud/about/): background, timeline, stack, profiles
 - [Contact](https://muhammadadil.cloud/contact/): email, phone, form
 

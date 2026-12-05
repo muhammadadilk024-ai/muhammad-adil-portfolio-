@@ -14,6 +14,7 @@ export const meta = {
   title: 'Privacy | Muhammad Adil',
   description: 'What muhammadadil.cloud collects (almost nothing), how the contact form works and who hosts the site.',
   robots: 'noindex, follow',
+  canonical: false,
   schema: graph(webPage({ path, name: 'Privacy note', description: 'Privacy note for muhammadadil.cloud.' }), person(), website(), breadcrumb(crumbs)),
 }
 
