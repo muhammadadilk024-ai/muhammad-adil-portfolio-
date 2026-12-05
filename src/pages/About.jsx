@@ -137,6 +137,7 @@ function AboutPage() {
             <p className="mt-4 flex flex-wrap gap-x-5 gap-y-2 text-base">
               <a className="link-inline" href="/projects/">See ten live client sites</a>
               <a className="link-inline" href="/services/">What I can build for you</a>
+              <a className="link-inline" href="/hire-laravel-developer-canada/">Hiring a Laravel developer in Canada</a>
               <a className="link-inline" href="/contact/">Start a project</a>
             </p>
           </div>
