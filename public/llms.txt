@@ -25,6 +25,23 @@ Contact: adil@muhammadadil.cloud
 - KnowWhere on Google Play (his app): https://play.google.com/store/apps/details?id=com.aatox.knowwhere
 - Employer: Tech Joint Solution, https://techjointsolution.com/
 
+## Selected client sites
+
+All live. Muhammad Adil was the developer on each one; the work page says whether that was solo or as part of Tech Joint Solution.
+
+- Gift King, https://giftking.ca/ : Shopify store with a custom theme, two products, a wishlist and checkout through Shop Pay, Apple Pay and cards, shipping across Canada
+- NAASAA, https://naasaa.org/ : custom HTML, CSS and JavaScript site for an independent, non-partisan platform connecting South Asia, its diaspora and North America
+- BC Scrap Cars, https://bcscrapcars.com/ : Laravel lead generation site with a multistep quote form, 12 Lower Mainland city pages and local structured data
+- Beauty Supply Call, https://beautysupplycall.com/ : Laravel ecommerce store for professional beauty equipment, with catalogue, cart, accounts and reviews
+- Medaan, https://medaan.ca/ : restaurant site in Calgary with menu categories, online ordering links, directions and Restaurant structured data
+- SB TraWorld, https://sb-traworld.com/ : bilingual English and German WordPress travel platform for Hajj and Umrah packages
+- Property Movers, https://propertymoversuk.com/ : removals site in Crawley, UK, with a 60 second postcode estimate and a WhatsApp handoff
+- Fusion Fora, https://fusionfora.com/ : WordPress consulting site for AI strategy and advisory
+- Paan Express, https://paanexpress.com/ : WordPress restaurant site for Brampton with a digital menu and local SEO structure
+- Lavish Bath, https://lavishbathcalgary.ca/ : WooCommerce store in Calgary for bath and kitchen products
+- MindCob, https://mindcob.com/ : custom full stack agency site with a CMS and lead capture
+- FAM Humanity, https://famhumanity.com/ : WordPress charity site with healthcare programs and a donation flow
+
 ## Facts
 
 - Name: Muhammad Adil (not the same person as other developers of that name in Pakistan, Australia or the United States)
