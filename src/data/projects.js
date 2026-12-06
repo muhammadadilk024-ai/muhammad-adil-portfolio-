@@ -20,7 +20,7 @@ export const projects = [
     imageAlt: 'Homepage of giftking.ca, a Shopify store for everyday essentials built by Muhammad Adil',
     summary:
       'A Shopify store for a small Canadian brand: a custom theme, two considered products, a wishlist and checkout through Shop Pay, Apple Pay and cards, shipping across Canada.',
-    role: 'Design, build and launch',
+    role: own,
     delivered: ['Shopify theme', 'Product and cart templates', 'Wishlist', 'Checkout setup', 'Launch'],
     stack: ['Shopify', 'Liquid', 'CSS', 'JavaScript'],
   },
@@ -40,7 +40,7 @@ export const projects = [
     imageAlt: 'Homepage of naasaa.org, a custom built dialogue platform connecting South Asia, its diaspora and North America',
     summary:
       'A custom HTML, CSS and JavaScript site for NAASAA, an independent, non-partisan platform connecting South Asia, its diaspora and North America through research, dialogue and convening.',
-    role: 'Design, build and launch',
+    role: own,
     delivered: ['Custom front-end build', 'Responsive layout', 'Section templates', 'Deployment'],
     stack: ['HTML', 'CSS', 'JavaScript'],
   },
