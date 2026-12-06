@@ -73,6 +73,7 @@ export const services = [
     ],
     fit: 'Retailers moving online, stores that have outgrown a marketplace, brands that need custom catalogue logic.',
     proof: [
+      { name: 'Gift King', href: 'https://giftking.ca/' },
       { name: 'Beauty Supply Call', href: 'https://beautysupplycall.com/' },
       { name: 'Lavish Bath', href: 'https://lavishbathcalgary.ca/' },
     ],

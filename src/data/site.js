@@ -18,10 +18,10 @@ export const site = {
   updated: '2026-10-29',
   // Pages changed since then. Schema dateModified reads these; keep public/sitemap.xml lastmod in step.
   pageUpdated: {
-    '/': '2026-12-05',
-    '/projects/': '2026-12-05',
-    '/services/': '2026-12-05',
-    '/about/': '2026-12-05',
+    '/': '2026-12-06',
+    '/projects/': '2026-12-06',
+    '/services/': '2026-12-06',
+    '/about/': '2026-12-06',
     '/contact/': '2026-12-05',
     '/projects/knowwhere/': '2026-12-05',
     '/projects/bc-scrap-cars/': '2026-12-05',
@@ -59,6 +59,6 @@ export const site = {
     { value: '20+', label: 'client projects delivered' },
     { value: '5', label: 'years building, since 2021' },
     // The number of entries in src/data/projects.js. Written out so this file stays free of imports and light on every page.
-    { value: '10', label: 'live client sites you can open' },
+    { value: '12', label: 'live client sites you can open' },
   ],
 }
