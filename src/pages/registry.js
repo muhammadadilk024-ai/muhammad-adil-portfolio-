@@ -5,6 +5,7 @@ import projects from './Projects.jsx'
 import contact from './Contact.jsx'
 import privacy from './Privacy.jsx'
 import hireLaravel from './HireLaravel.jsx'
+import hireFlutter from './HireFlutter.jsx'
 import { caseStudyPages } from './CaseStudy.jsx'
 
 /** Every prerendered route, keyed by path. */
@@ -16,5 +17,6 @@ export const pages = {
   ...caseStudyPages,
   '/contact/': contact,
   '/hire-laravel-developer-canada/': hireLaravel,
+  '/hire-flutter-developer-canada/': hireFlutter,
   '/privacy/': privacy,
 }
