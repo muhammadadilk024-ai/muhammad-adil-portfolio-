@@ -22,6 +22,7 @@ export default defineConfig({
         sbTraworld: resolve(root, 'projects/sb-traworld/index.html'),
         contact: resolve(root, 'contact/index.html'),
         hireLaravel: resolve(root, 'hire-laravel-developer-canada/index.html'),
+        hireFlutter: resolve(root, 'hire-flutter-developer-canada/index.html'),
         privacy: resolve(root, 'privacy/index.html'),
         notFound: resolve(root, '404.html'),
       },
