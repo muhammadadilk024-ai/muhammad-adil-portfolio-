@@ -41,6 +41,9 @@ export const caseStudies = [
       'Published on Google Play as KnowWhere: Find Stuff by Voice, under Aatox, the small software company Muhammad founded in 2026. It is free, with no account and no ads.',
       'Automated test suite across repositories, services, flows, accessibility and security, plus a Node test suite for the Worker.',
     ],
+    result:
+      'Shipped and live on Google Play — free, no account, installable in a minute. English, Hindi and Urdu work in the same conversation, and every memory stays in an encrypted database on the phone. It is a released product, not a prototype or a mockup.',
+    checked: 'Checked 7 Dec 2026 — the Play Store listing is public and the app can be installed by anyone.',
     stack: ['Flutter', 'Dart', 'Kotlin', 'Riverpod', 'Drift', 'SQLite3MultipleCiphers', 'Cloudflare Workers', 'Gemini Live API'],
     related: ['bc-scrap-cars', 'sb-traworld'],
     mock: 'phone',
@@ -109,6 +112,9 @@ export const caseStudies = [
       'Built as the sole developer: architecture, code, integrations, testing and launch.',
     ],
     stack: ['Laravel', 'PHP', 'MySQL', 'Blade', 'Structured data', 'Local SEO'],
+    result:
+      'Live with 12 Lower Mainland city pages, five service pages, three buying guides and a FAQ page — 31 URLs in total. Every page has its own title, and each city page carries breadcrumbs and local structured data (AutoWrecker plus FAQPage). The quote is split into small steps rather than one long form, so it stays short enough to finish on a phone.',
+    checked: 'Checked 7 Dec 2026 — 31 URLs in the sitemap, 12 of them city pages.',
     related: ['sb-traworld', 'knowwhere'],
     image: '/images/projects/spotlight/bc-scrap-cars.webp',
     imageAlt: 'Homepage of bcscrapcars.com with the instant quote form',
@@ -147,6 +153,9 @@ export const caseStudies = [
       'Every section is editable by the client in both languages.',
     ],
     stack: ['WordPress', 'PHP', 'JavaScript', 'Custom plugins', 'Bilingual UX'],
+    result:
+      'One site carries the whole journey in English and German — destinations, Hajj and Umrah packages, an academy, FAQs and enquiries — with the German pages sitting beside the English ones instead of on a separate site.',
+    checked: 'Checked 7 Dec 2026 — German pages live at /faqs-german/, /umrah-academy-german/ and /about-2/.',
     related: ['bc-scrap-cars', 'knowwhere'],
     image: '/images/projects/spotlight/sb-traworld.webp',
     imageAlt: 'Homepage of sb-traworld.com showing travel packages',

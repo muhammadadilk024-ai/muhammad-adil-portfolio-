@@ -141,6 +141,15 @@ function CaseStudyPage({ study }) {
         </ul>
       </Block>
 
+      {study.result && (
+        <Block eyebrow="the result" title="Where it stands">
+          <p className="text-lg text-ink sm:text-xl" data-reveal>{study.result}</p>
+          {study.checked && (
+            <p className="mt-4 border-l-2 border-leaf pl-4 text-sm text-mute" data-reveal>{study.checked}</p>
+          )}
+        </Block>
+      )}
+
       {gallery && (
         <section id="gallery" className="section border-t border-line">
           <div className="container-x">
