@@ -15,6 +15,7 @@ Contact: adil@muhammadadil.cloud
 - [Services](https://muhammadadil.cloud/services/): custom web platforms, AI apps and agents, mobile apps, ecommerce, SEO and performance
 - [Hire a Laravel developer in Canada](https://muhammadadil.cloud/hire-laravel-developer-canada/): what a Laravel build includes, the BC Scrap Cars proof, how a project runs, FAQ and contact
 - [Hire a Flutter developer in Canada](https://muhammadadil.cloud/hire-flutter-developer-canada/): one codebase for iOS and Android, native Android depth, in-app AI, KnowWhere on Google Play as the proof, FAQ and contact
+- [Hire a Shopify developer in Canada](https://muhammadadil.cloud/hire-shopify-developer-canada/): custom Liquid themes, store and checkout setup, speed, migrations, Gift King (giftking.ca) as the proof, FAQ and contact
 - [About](https://muhammadadil.cloud/about/): background, timeline, stack, profiles
 - [Contact](https://muhammadadil.cloud/contact/): email, phone, form
 

@@ -9,6 +9,12 @@ import { site } from '../data/site.js'
 import { testimonialFor } from '../data/testimonials.js'
 import { graph, ids, person, aatox, website, webPage, breadcrumb, softwareApp, imageObject } from '../seo/schema.js'
 
+// Where a case study has an obvious next step for a client, point it at the matching hire page.
+const hireLink = {
+  knowwhere: { label: 'Hire a Flutter developer in Canada', href: '/hire-flutter-developer-canada/' },
+  'bc-scrap-cars': { label: 'Hire a Laravel developer in Canada', href: '/hire-laravel-developer-canada/' },
+}
+
 function Facts({ study }) {
   const rows = [
     { label: 'status', value: study.status },
@@ -146,6 +152,11 @@ function CaseStudyPage({ study }) {
           <p className="text-lg text-ink sm:text-xl" data-reveal>{study.result}</p>
           {study.checked && (
             <p className="mt-4 border-l-2 border-leaf pl-4 text-sm text-mute" data-reveal>{study.checked}</p>
+          )}
+          {hireLink[study.slug] && (
+            <p className="mt-5 text-base" data-reveal>
+              <a className="link-inline" href={hireLink[study.slug].href}>{hireLink[study.slug].label}</a>
+            </p>
           )}
         </Block>
       )}
