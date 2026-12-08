@@ -31,7 +31,7 @@ export function Footer() {
         <nav className="md:col-span-3" aria-label="Footer pages">
           <p className="hand text-xl text-leaf">around the site</p>
           <ul className="mt-3 space-y-2 text-sm">
-            {[{ label: 'Home', href: '/' }, ...site.nav, { label: 'KnowWhere case study', href: '/projects/knowwhere/' }, { label: 'Hire a Laravel developer', href: '/hire-laravel-developer-canada/' }, { label: 'Hire a Flutter developer', href: '/hire-flutter-developer-canada/' }].map((link) => (
+            {[{ label: 'Home', href: '/' }, ...site.nav, { label: 'KnowWhere case study', href: '/projects/knowwhere/' }, { label: 'Hire a Laravel developer', href: '/hire-laravel-developer-canada/' }, { label: 'Hire a Flutter developer', href: '/hire-flutter-developer-canada/' }, { label: 'Hire a Shopify developer', href: '/hire-shopify-developer-canada/' }].map((link) => (
               <li key={link.href}>
                 <a href={link.href} className="font-semibold text-ink transition-colors duration-300 ease-fluid hover:text-leaf">
                   {link.label}
