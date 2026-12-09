@@ -32,7 +32,7 @@ export function person() {
       'AI agents', 'LLM API integration', 'Voice AI', 'Gemini API', 'Supabase', 'Cloudflare Workers',
       'Technical SEO', 'Local SEO', 'Core Web Vitals',
     ],
-    disambiguatingDescription: 'Full stack and AI developer in Canada; developer at Tech Joint Solution in Calgary and founder of Aatox. Not the developer of the same name in Pakistan, Australia or the United States.',
+    disambiguatingDescription: 'Canada-based full stack and AI developer at Tech Joint Solution in Calgary and founder of Aatox, the maker of KnowWhere. His portfolio and case studies are at muhammadadil.cloud.',
     sameAs: [site.linkedin, site.github, site.aatoxAbout, site.knowwherePlay],
   }
 }
@@ -55,7 +55,7 @@ export function aatox() {
     url: site.aatox,
     foundingDate: '2026',
     founder: { '@id': ids.person },
-    sameAs: [site.aatoxLinkedin],
+    sameAs: [site.aatoxLinkedin, site.aatoxCrunchbase],
   }
 }
 

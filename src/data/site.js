@@ -15,13 +15,13 @@ export const site = {
   location: 'Canada',
   workMode: 'Remote',
   since: 2021,
-  updated: '2026-10-29',
+  updated: '2026-12-09',
   // Pages changed since then. Schema dateModified reads these; keep public/sitemap.xml lastmod in step.
   pageUpdated: {
-    '/': '2026-12-06',
+    '/': '2026-12-09',
     '/projects/': '2026-12-06',
     '/services/': '2026-12-07',
-    '/about/': '2026-12-06',
+    '/about/': '2026-12-09',
     '/contact/': '2026-12-06',
     '/projects/knowwhere/': '2026-12-07',
     '/projects/bc-scrap-cars/': '2026-12-07',
@@ -36,6 +36,7 @@ export const site = {
   aatox: 'https://aatox.com/',
   aatoxAbout: 'https://aatox.com/about/',
   aatoxLinkedin: 'https://www.linkedin.com/company/aatox/',
+  aatoxCrunchbase: 'https://www.crunchbase.com/organization/aatox',
   knowwhere: 'https://aatox.com/knowwhere/',
   knowwherePlay: 'https://play.google.com/store/apps/details?id=com.aatox.knowwhere',
   employer: {
