@@ -46,7 +46,7 @@ All live. Muhammad Adil was the developer on each one; the work page says whethe
 
 ## Facts
 
-- Name: Muhammad Adil (not the same person as other developers of that name in Pakistan, Australia or the United States)
+- Name: Muhammad Adil, full stack and AI developer based in Canada; portfolio at https://muhammadadil.cloud/
 - Location: Canada, works remotely
 - Building since: 2021
 - Client projects delivered: 20+
