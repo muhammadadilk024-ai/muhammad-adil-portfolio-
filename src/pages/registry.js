@@ -7,6 +7,7 @@ import privacy from './Privacy.jsx'
 import hireLaravel from './HireLaravel.jsx'
 import hireFlutter from './HireFlutter.jsx'
 import hireShopify from './HireShopify.jsx'
+import hireWordPress from './HireWordPress.jsx'
 import { caseStudyPages } from './CaseStudy.jsx'
 
 /** Every prerendered route, keyed by path. */
@@ -20,5 +21,6 @@ export const pages = {
   '/hire-laravel-developer-canada/': hireLaravel,
   '/hire-flutter-developer-canada/': hireFlutter,
   '/hire-shopify-developer-canada/': hireShopify,
+  '/hire-wordpress-developer-canada/': hireWordPress,
   '/privacy/': privacy,
 }

@@ -29,6 +29,7 @@ export const site = {
     '/hire-laravel-developer-canada/': '2026-12-06',
     '/hire-flutter-developer-canada/': '2026-12-07',
     '/hire-shopify-developer-canada/': '2026-12-08',
+    '/hire-wordpress-developer-canada/': '2026-12-10',
     '/privacy/': '2026-12-06',
   },
   linkedin: 'https://www.linkedin.com/in/muhammad-adil-15aa61297/',
