@@ -13,6 +13,7 @@ import { graph, ids, person, aatox, website, webPage, breadcrumb, softwareApp, i
 const hireLink = {
   knowwhere: { label: 'Hire a Flutter developer in Canada', href: '/hire-flutter-developer-canada/' },
   'bc-scrap-cars': { label: 'Hire a Laravel developer in Canada', href: '/hire-laravel-developer-canada/' },
+  'sb-traworld': { label: 'Hire a WordPress developer in Canada', href: '/hire-wordpress-developer-canada/' },
 }
 
 function Facts({ study }) {

@@ -78,8 +78,9 @@ function ServicesPage() {
           <p className="text-base text-mute">
             Hiring for a specific stack? Read the detail on{' '}
             <a className="link-inline" href="/hire-laravel-developer-canada/">hiring a Laravel developer in Canada</a>,{' '}
-            <a className="link-inline" href="/hire-flutter-developer-canada/">hiring a Flutter developer in Canada</a> or{' '}
-            <a className="link-inline" href="/hire-shopify-developer-canada/">hiring a Shopify developer in Canada</a>.
+            <a className="link-inline" href="/hire-flutter-developer-canada/">hiring a Flutter developer in Canada</a>,{' '}
+            <a className="link-inline" href="/hire-shopify-developer-canada/">hiring a Shopify developer in Canada</a> or{' '}
+            <a className="link-inline" href="/hire-wordpress-developer-canada/">hiring a WordPress developer in Canada</a>.
           </p>
           {services.map((service, index) => (
             <article key={service.slug} id={service.slug} className="sheet scroll-mt-24 grid gap-8 p-6 sm:p-8 lg:grid-cols-12 lg:p-10" data-reveal style={{ '--d': `${(index % 2) * 80}ms` }}>

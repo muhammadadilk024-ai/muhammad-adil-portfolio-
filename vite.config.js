@@ -24,6 +24,7 @@ export default defineConfig({
         hireLaravel: resolve(root, 'hire-laravel-developer-canada/index.html'),
         hireFlutter: resolve(root, 'hire-flutter-developer-canada/index.html'),
         hireShopify: resolve(root, 'hire-shopify-developer-canada/index.html'),
+        hireWordPress: resolve(root, 'hire-wordpress-developer-canada/index.html'),
         privacy: resolve(root, 'privacy/index.html'),
         notFound: resolve(root, '404.html'),
       },
