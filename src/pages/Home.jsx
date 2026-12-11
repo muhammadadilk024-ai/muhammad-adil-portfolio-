@@ -8,6 +8,7 @@ import { Chat } from '../components/Chat.jsx'
 import { Path } from '../components/Path.jsx'
 import { FaqList } from '../components/FaqList.jsx'
 import { OfferPopup } from '../components/OfferPopup.jsx'
+import { PriceTicket } from '../components/PriceTicket.jsx'
 import { site } from '../data/site.js'
 import { services } from '../data/services.js'
 import { steps, quotes } from '../data/home.js'
@@ -157,46 +158,37 @@ function Offer() {
   return (
     <section id="free-website" className="section scroll-mt-16 pt-0">
       <div className="container-x">
-        <div className="grid gap-6 lg:grid-cols-12" data-reveal>
-          <div className="lg:col-span-7">
-            <div className="sheet relative p-6 sm:p-10">
-              <span className="note absolute -right-3 -top-3" style={{ '--rot': '4deg' }}>first {offer.spots} businesses</span>
+        <div className="on-dark relative overflow-hidden rounded-[2rem] bg-ink px-6 py-11 sm:px-10 sm:py-14" data-reveal>
+          <span className="pointer-events-none absolute -left-24 -top-24 h-72 w-72 rounded-full bg-leaf/40 blur-3xl" aria-hidden="true" />
+          <span className="pointer-events-none absolute -bottom-28 right-0 h-72 w-72 rounded-full bg-sprout/15 blur-3xl" aria-hidden="true" />
+
+          <div className="relative grid gap-10 lg:grid-cols-12 lg:items-center lg:gap-12">
+            <div className="lg:col-span-7">
               <p className="eyebrow">for local businesses in Canada</p>
-              <h2 className="mt-2 max-w-xl text-3xl sm:text-4xl">A website for your business, with nothing to pay for the build.</h2>
-              <p className="mt-4 max-w-xl text-base text-ink/80">
-                If you run a local business and you are already on Google Business Profile or Google Maps, I build the
-                site and charge nothing for it. The first ten businesses pay ${offer.monthly} CAD a month for hosting and
-                domain, ${offer.standard} after that. The first month is due once your site is live.
+              <h2 className="mt-2 max-w-xl text-4xl text-paper sm:text-5xl lg:text-6xl">
+                Your website costs <span className="text-sprout">${offer.build}</span> to build.
+              </h2>
+              <p className="mt-4 max-w-xl text-base text-paper/75 sm:text-lg">
+                {`$${offer.monthly}`} a month covers hosting, domain, maintenance and unlimited changes. The first
+                {' '}{offer.spots} businesses get that price, instead of {`$${offer.standard}`}. No contract, cancel any time.
               </p>
-              <div className="mt-6 flex flex-wrap items-center gap-4">
+              <div className="mt-7 flex flex-wrap items-center gap-4">
                 <a href={offer.path} className="btn btn-primary">
-                  See the offer and register <Icon name="arrow-up-right" className="h-4 w-4" />
+                  Take one of the {offer.spots} spots <Icon name="arrow-up-right" className="h-4 w-4" />
                 </a>
-                <span className="text-sm text-mute">Canada only · {offer.payment} · no deposit</span>
+                <a href={offer.path} className="link-arrow">What is included</a>
               </div>
-            </div>
-          </div>
-          <div className="lg:col-span-5">
-            <div className="sheet sheet-sky h-full p-6 sm:p-8">
-              <p className="hand text-2xl text-leaf">what it costs</p>
-              <ul className="mt-4 space-y-4">
-                <li className="flex items-baseline justify-between gap-4 border-b border-ink/10 pb-4">
-                  <span className="text-base text-ink/85">First {offer.spots} businesses</span>
-                  <span className="text-2xl font-bold text-ink">${offer.monthly}<span className="text-sm font-semibold text-mute">/mo</span></span>
-                </li>
-                <li className="flex items-baseline justify-between gap-4 border-b border-ink/10 pb-4">
-                  <span className="text-base text-ink/85">Build</span>
-                  <span className="text-2xl font-bold text-leaf">free</span>
-                </li>
-                <li className="flex items-baseline justify-between gap-4">
-                  <span className="text-base text-ink/85">After the first {offer.spots}</span>
-                  <span className="text-2xl font-bold text-ink">${offer.standard}<span className="text-sm font-semibold text-mute">/mo</span></span>
-                </li>
+              <ul className="mt-6 flex flex-wrap gap-x-5 gap-y-2 text-sm text-paper/65">
+                {['No deposit', 'First month after launch', `${offer.region} only · ${offer.payment}`].map((line) => (
+                  <li key={line} className="flex items-center gap-2">
+                    <Icon name="check" className="h-4 w-4 text-sprout" />
+                    {line}
+                  </li>
+                ))}
               </ul>
-              <p className="mt-4 text-sm text-ink/70">
-                Hosting, domain and HTTPS are inside the monthly price. No build fee, no deposit, and no charge until
-                the site is live and linked to your Google listing.
-              </p>
+            </div>
+            <div className="lg:col-span-5">
+              <PriceTicket punch="var(--color-ink)" className="mx-auto max-w-sm lg:ml-auto lg:mr-6" />
             </div>
           </div>
         </div>

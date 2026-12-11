@@ -165,10 +165,10 @@ export function OfferForm() {
   }
 
   return (
-    <form onSubmit={handleSubmit} noValidate className="sheet space-y-6 p-6 sm:p-8">
+    <form onSubmit={handleSubmit} noValidate className="sheet space-y-5 p-5 sm:space-y-6 sm:p-8">
       <input type="text" name="_honey" className="hidden" tabIndex={-1} autoComplete="off" aria-hidden="true" />
 
-      <div className="grid gap-6 sm:grid-cols-2">
+      <div className="grid gap-4 sm:grid-cols-2 sm:gap-6">
         <div>
           <label htmlFor="offer-name" className="mb-2 block text-sm font-bold text-ink">Your name</label>
           <input id="offer-name" name="name" type="text" autoComplete="name" className="input" aria-invalid={errors.name ? 'true' : undefined} aria-describedby={errors.name ? 'offer-name-error' : undefined} onBlur={handleBlur} />
@@ -181,7 +181,7 @@ export function OfferForm() {
         </div>
       </div>
 
-      <div className="grid gap-6 sm:grid-cols-2">
+      <div className="grid gap-4 sm:grid-cols-2 sm:gap-6">
         <div>
           <label htmlFor="offer-business" className="mb-2 block text-sm font-bold text-ink">Business name</label>
           <input id="offer-business" name="business" type="text" autoComplete="organization" className="input" aria-invalid={errors.business ? 'true' : undefined} aria-describedby={errors.business ? 'offer-business-error' : undefined} onBlur={handleBlur} />
@@ -240,9 +240,8 @@ export function OfferForm() {
       </button>
 
       <p className="text-xs text-mute">
-        ${offer.monthly} CAD a month for hosting and domain for the first {offer.spots} businesses, ${offer.standard} after that.
-        Canada only, paid by {offer.payment}. Your first month is charged after the site is live. Registering
-        costs nothing and does not commit you.
+        ${offer.monthly} CAD a month covers hosting, domain, maintenance and changes for the first {offer.spots} businesses, ${offer.standard} after that.
+        No contract, cancel any time, and nothing is due until the site is live. Canada only, paid by {offer.payment}.
       </p>
     </form>
   )

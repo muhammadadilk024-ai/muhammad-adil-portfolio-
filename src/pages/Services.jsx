@@ -173,7 +173,8 @@ function ServicesPage() {
               <p className="hand text-2xl text-leaf">if you run a local business</p>
               <p className="mt-1 text-base text-ink/85">
                 A website with nothing to pay for the build: the first {offer.spots} businesses pay ${offer.monthly} CAD a
-                month for hosting and domain, ${offer.standard} after that, and the first payment comes after launch.
+                month for hosting, domain, maintenance and changes, ${offer.standard} after that, with no contract and
+                the first payment after launch.
               </p>
             </div>
             <a href={offer.path} className="btn btn-ink btn-sm">

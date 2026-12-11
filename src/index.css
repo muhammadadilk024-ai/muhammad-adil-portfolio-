@@ -596,11 +596,80 @@
   .toast { position: fixed; left: 50%; bottom: 1.5rem; z-index: 60; transform: translate(-50%, 1rem); opacity: 0; pointer-events: none; border-radius: 9999px; background: var(--color-ink); color: var(--color-paper); padding: 0.6rem 1.1rem; font-weight: 600; font-size: 0.9rem; transition: opacity 0.3s var(--ease-fluid), transform 0.4s var(--ease-spring); }
   .toast.is-on { opacity: 1; transform: translate(-50%, 0); }
 
-  /* The free website offer card: a corner note, never a wall over the page */
-  .offer-pop { position: fixed; right: 1rem; bottom: 1rem; z-index: 55; width: min(21rem, calc(100vw - 2rem)); }
-  .offer-pop-in { animation: offer-in 0.5s var(--ease-fluid) both; }
-  @keyframes offer-in { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+  /* The free website offer: one loud paper ticket, reused on the home band, the offer hero and the corner card */
+  .ticket {
+    --rot: -3deg;
+    position: relative;
+    border-radius: 1.1rem;
+    background: var(--color-note);
+    color: var(--color-ink);
+    box-shadow: 0 26px 50px -26px rgba(14, 26, 38, 0.55), inset 0 0 0 1px rgba(14, 26, 38, 0.08);
+    transform: rotate(var(--rot));
+    transition: transform 0.7s var(--ease-fluid), box-shadow 0.7s var(--ease-fluid);
+  }
+  .ticket:hover { transform: rotate(0deg) translateY(-4px); box-shadow: 0 34px 60px -28px rgba(14, 26, 38, 0.6), inset 0 0 0 1px rgba(14, 26, 38, 0.08); }
+  .ticket-cut { position: relative; height: 0; border-top: 2px dashed rgba(14, 26, 38, 0.24); }
+  .ticket-punch { position: absolute; top: -0.8rem; width: 1.6rem; height: 1.6rem; border-radius: 9999px; background: var(--punch, var(--color-paper)); }
+  .ticket-punch-l { left: -0.8rem; }
+  .ticket-punch-r { right: -0.8rem; }
+
+  .sticker {
+    position: absolute;
+    display: inline-block;
+    padding: 0.4rem 0.8rem 0.45rem;
+    border-radius: 5px;
+    background: var(--color-leaf);
+    color: #fff;
+    font-family: var(--font-hand);
+    font-weight: 600;
+    font-size: 1.15rem;
+    line-height: 1;
+    white-space: nowrap;
+    box-shadow: 0 12px 20px -12px rgba(14, 26, 38, 0.7);
+    transform: rotate(var(--rot, 4deg));
+  }
+  .on-dark .sticker { background: var(--color-sprout); color: var(--color-ink); }
+
+  .proof-fan { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.6rem; }
+  .proof-fan > li:nth-child(3) { grid-column: 1 / -1; }
+  @media (min-width: 640px) {
+    .proof-fan { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
+    .proof-fan > li:nth-child(3) { grid-column: auto; }
+    .proof-fan > li:nth-child(1) { transform: rotate(-2deg) translateY(8px); }
+    .proof-fan > li:nth-child(2) { transform: translateY(-4px); z-index: 1; }
+    .proof-fan > li:nth-child(3) { transform: rotate(2deg) translateY(8px); }
+  }
+  @media (hover: hover) and (min-width: 640px) {
+    .proof-fan > li { transition: transform 0.6s var(--ease-fluid); }
+    .proof-fan > li:hover { transform: translateY(-6px) rotate(0deg); }
+  }
+
+  /* The free website offer card: a corner ticket, never a wall over the page */
+  .offer-pop { position: fixed; right: 1rem; bottom: 1rem; z-index: 55; width: min(21.5rem, calc(100vw - 2rem)); }
+  .offer-pop-card { position: relative; overflow: hidden; border-radius: 1.25rem; background: #fff; box-shadow: 0 30px 60px -24px rgba(14, 26, 38, 0.5); animation: offer-in 0.55s var(--ease-fluid) both; }
+  .offer-pop-head { position: relative; padding: 1.1rem 1.25rem 1rem; background: linear-gradient(150deg, var(--color-leaf) 0%, #0f5f3b 100%); }
+  .offer-pop-body { padding: 0.9rem 1.25rem 1.1rem; }
+  .offer-pop-x { position: absolute; right: 0.6rem; top: 0.6rem; z-index: 2; display: grid; place-items: center; width: 1.85rem; height: 1.85rem; border-radius: 9999px; background: rgba(246, 248, 243, 0.16); color: var(--color-paper); transition: background-color 0.3s var(--ease-fluid); }
+  .offer-pop-x:hover { background: rgba(246, 248, 243, 0.3); }
+  @keyframes offer-in { from { opacity: 0; transform: translateY(16px) rotate(-1.5deg); } to { opacity: 1; transform: none; } }
   @media (max-width: 639px) { .offer-pop { left: 1rem; right: 1rem; bottom: 4.75rem; width: auto; } }
+
+  /* Phone bar on the offer page */
+  .offer-bar {
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 45;
+    padding: 0.6rem 1rem calc(0.6rem + env(safe-area-inset-bottom));
+    background: rgba(246, 248, 243, 0.95);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    border-top: 1px solid var(--color-line);
+    transform: translateY(110%);
+    transition: transform 0.5s var(--ease-fluid);
+  }
+  .offer-bar.is-on { transform: none; }
 
   /* Cursor badge over project cards (pointer devices only) */
   .cursor-badge { position: fixed; left: 0; top: 0; z-index: 70; pointer-events: none; width: 5.5rem; height: 5.5rem; margin: -2.75rem 0 0 -2.75rem; border-radius: 50%; background: var(--color-sprout); color: var(--color-ink); display: grid; place-items: center; font-weight: 800; font-size: 0.8rem; letter-spacing: 0.02em; opacity: 0; transform: scale(0.4); transition: opacity 0.3s var(--ease-fluid), transform 0.4s var(--ease-spring); }
@@ -764,6 +833,7 @@
     .btn, .surface-hover, .sheet-hover, .link-arrow, .menu, .menu-item, .pile, .print, .print-inner, .print-note, .show-info, .show-thumb, .show-btn { transition: none; }
     html.js .pile.is-in .print, .show-progress { animation: none; }
     .print[data-pos="0"] .print-inner { transform: none; }
-    .offer-pop-in { animation: none; }
+    .offer-pop-card, .offer-bar, .ticket, .proof-fan > li { animation: none; transition: none; }
+    .proof-fan > li:hover, .ticket:hover { transform: none; }
   }
 }

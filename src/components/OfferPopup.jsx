@@ -9,9 +9,9 @@ const DELAY_MS = 18000
 const SCROLL_PX = 900
 
 /**
- * A small offer card in the corner, not a wall over the page: it opens by itself after 18 seconds or once the
- * visitor has scrolled a screen, whichever comes first, hides again if the home page's offer band comes into view,
- * and stays quiet for a week once dismissed or followed.
+ * A ticket in the corner, not a wall over the page: it opens by itself after 18 seconds or once the visitor has
+ * scrolled a screen, whichever comes first, hides again if the home page's offer band comes into view, and stays
+ * quiet for a week once dismissed or followed.
  */
 export function OfferPopup() {
   const [show, setShow] = useState(false)
@@ -72,24 +72,37 @@ export function OfferPopup() {
 
   return (
     <aside className="offer-pop" aria-label="Free website offer">
-      <div className="offer-pop-in sheet relative p-5 pr-12">
+      <div className="offer-pop-card">
         <button
           type="button"
           onClick={close}
-          className="absolute right-3 top-3 grid h-8 w-8 place-items-center rounded-full text-mute transition hover:bg-paper hover:text-ink"
+          className="offer-pop-x"
           aria-label="Dismiss this offer"
         >
-          <Icon name="x" className="h-4 w-4" />
+          <Icon name="x" className="h-3.5 w-3.5" />
         </button>
-        <p className="hand text-xl leading-none text-leaf">local businesses, Canada</p>
-        <p className="mt-2 text-base font-bold text-ink">Free website. You pay hosting.</p>
-        <p className="mt-1 text-sm text-mute">
-          ${offer.monthly} CAD a month for hosting and domain for the first {offer.spots} businesses, ${offer.standard} after that.
-          First payment only once your site is live.
-        </p>
-        <a href={offer.path} onClick={close} className="btn btn-ink btn-sm mt-4">
-          See the offer <Icon name="arrow-up-right" className="h-3.5 w-3.5" />
-        </a>
+
+        <div className="offer-pop-head">
+          <p className="hand text-xl leading-none text-sprout">ten spots · Canada only</p>
+          <p className="mt-1 flex items-baseline gap-2">
+            <span className="text-4xl font-extrabold leading-none tracking-[-0.04em] text-paper">${offer.build}</span>
+            <span className="text-sm font-bold text-paper/80">to build</span>
+          </p>
+        </div>
+
+        <div className="offer-pop-body">
+          <p className="text-sm font-semibold text-ink">
+            <span className="text-lg font-extrabold">${offer.monthly}</span> CAD a month
+            <span className="text-mute"> · </span>
+            <s className="text-ink/45">${offer.standard}</s> after the ten
+          </p>
+          <p className="mt-1 text-xs leading-relaxed text-mute">
+            Hosting, domain, maintenance and changes. No contract, cancel any time.
+          </p>
+          <a href={offer.path} onClick={close} className="btn btn-primary btn-sm mt-3 w-full">
+            Take one of the ten spots <Icon name="arrow-up-right" className="h-3.5 w-3.5" />
+          </a>
+        </div>
       </div>
     </aside>
   )
