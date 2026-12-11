@@ -13,12 +13,12 @@ export function Chat() {
     <div ref={ref} className="chat mx-auto max-w-2xl space-y-6">
       {testimonials.map((item, index) => (
         <div key={item.project} className="bubble-row" style={{ '--d': `${index * 170}ms` }}>
-          <p className="hand mb-1 ml-4 text-xl leading-none text-leaf">{item.client}</p>
+          <p className="hand mb-1 ml-4 text-xl leading-none text-leaf">{item.person || item.client}</p>
           <div className="bubble">
             <p className="text-lg leading-snug text-ink sm:text-xl">{item.quote}</p>
           </div>
           <p className="ml-4 mt-1.5 text-xs text-mute">
-            {item.context},{' '}
+            {item.client}, {item.context},{' '}
             <a href={item.url} target="_blank" rel="noopener" className="link-inline">
               {domain(item.url)}
             </a>

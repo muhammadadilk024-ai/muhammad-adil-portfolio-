@@ -202,6 +202,7 @@ function AboutPage() {
           <ul className="mt-8 flex flex-wrap gap-3" data-reveal>
             <li><a href={site.linkedin} target="_blank" rel="noopener" className="btn btn-secondary"><Icon name="linkedin-logo" className="h-4 w-4" /> LinkedIn</a></li>
             <li><a href={site.github} target="_blank" rel="noopener" className="btn btn-secondary"><Icon name="github-logo" className="h-4 w-4" /> GitHub</a></li>
+            <li><a href={site.crunchbase} target="_blank" rel="noopener" className="btn btn-secondary"><Icon name="globe" className="h-4 w-4" /> Crunchbase</a></li>
             <li><a href={site.aatox} target="_blank" rel="noopener" className="btn btn-secondary"><Icon name="globe" className="h-4 w-4" /> Aatox</a></li>
             <li><a href={site.knowwherePlay} target="_blank" rel="noopener" className="btn btn-secondary"><Icon name="device-mobile" className="h-4 w-4" /> KnowWhere on Google Play</a></li>
             <li><a href={site.resume} download={site.resumeName} className="btn btn-secondary"><Icon name="download-simple" className="h-4 w-4" /> Resume (PDF)</a></li>

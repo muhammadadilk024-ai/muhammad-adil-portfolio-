@@ -33,7 +33,7 @@ export function person() {
       'Technical SEO', 'Local SEO', 'Core Web Vitals',
     ],
     disambiguatingDescription: 'Canada-based full stack and AI developer at Tech Joint Solution in Calgary and founder of Aatox, the maker of KnowWhere. His portfolio and case studies are at muhammadadil.cloud.',
-    sameAs: [site.linkedin, site.github, site.aatoxAbout, site.knowwherePlay],
+    sameAs: [site.linkedin, site.github, site.crunchbase, site.aatoxAbout, site.knowwherePlay],
   }
 }
 
