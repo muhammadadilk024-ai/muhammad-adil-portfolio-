@@ -18,6 +18,7 @@ Contact: adil@muhammadadil.cloud
 - [Hire a Shopify developer in Canada](https://muhammadadil.cloud/hire-shopify-developer-canada/): custom Liquid themes, store and checkout setup, speed, migrations, Gift King (giftking.ca) as the proof, FAQ and contact
 - [Hire a WordPress developer in Canada](https://muhammadadil.cloud/hire-wordpress-developer-canada/): custom coded themes and plugins, bilingual sites, WooCommerce and donation flows, SB TraWorld (sb-traworld.com) and three more live WordPress builds as the proof, FAQ and contact
 - [About](https://muhammadadil.cloud/about/): background, timeline, stack, profiles
+- [Free website for local businesses in Canada](https://muhammadadil.cloud/free-website/): the build is free, the first ten businesses pay $40 CAD a month for hosting and domain ($65 after that), first payment after launch, Canada only, paid by Interac e-transfer
 - [Contact](https://muhammadadil.cloud/contact/): email, phone, form
 
 ## Official profiles

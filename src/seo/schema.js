@@ -160,6 +160,43 @@ export function hireService({ path, name, serviceType, description }) {
   }
 }
 
+/**
+ * The free website offer as a service with two prices, so a crawler or an assistant reads the same terms a
+ * person does: a free build, $40 CAD a month for the first ten businesses, $65 afterwards, Canada only.
+ */
+export function offerService({ path, name, description, monthly, standard, spots, currency, region }) {
+  const price = (value, label) => ({
+    '@type': 'Offer',
+    name: label,
+    price: value,
+    priceCurrency: currency,
+    priceSpecification: {
+      '@type': 'UnitPriceSpecification',
+      price: value,
+      priceCurrency: currency,
+      unitCode: 'MON',
+      billingDuration: 'P1M',
+    },
+    eligibleRegion: { '@type': 'Country', name: region },
+    availability: 'https://schema.org/InStock',
+    url: `${U}${path}`,
+  })
+  return {
+    '@type': 'Service',
+    '@id': `${U}${path}#service`,
+    name,
+    serviceType: 'Website design, hosting and domain for local businesses',
+    description,
+    provider: { '@id': ids.person },
+    areaServed: { '@type': 'Country', name: region },
+    offers: [
+      price(monthly, `First ${spots} businesses`),
+      price(standard, 'Standard monthly price'),
+    ],
+    url: `${U}${path}`,
+  }
+}
+
 export function itemList(items, path, name) {
   return {
     '@type': 'ItemList',

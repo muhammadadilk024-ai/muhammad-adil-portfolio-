@@ -6,6 +6,7 @@ import { Testimonials } from '../components/Testimonials.jsx'
 import { services } from '../data/services.js'
 import { steps } from '../data/home.js'
 import { servicesFaq } from '../data/faq.js'
+import { offer } from '../data/offer.js'
 import { graph, person, employer, website, webPage, breadcrumb, professionalService, faqPage } from '../seo/schema.js'
 
 const path = '/services/'
@@ -164,6 +165,23 @@ function ServicesPage() {
       </section>
 
       <Testimonials intro="What it is like to work with me, from the people who did." />
+
+      <section className="section pt-0">
+        <div className="container-x">
+          <div className="sheet sheet-sky flex flex-wrap items-center justify-between gap-5 p-6 sm:p-8" data-reveal>
+            <div className="max-w-2xl">
+              <p className="hand text-2xl text-leaf">if you run a local business</p>
+              <p className="mt-1 text-base text-ink/85">
+                A website with nothing to pay for the build: the first {offer.spots} businesses pay ${offer.monthly} CAD a
+                month for hosting and domain, ${offer.standard} after that, and the first payment comes after launch.
+              </p>
+            </div>
+            <a href={offer.path} className="btn btn-ink btn-sm">
+              See the offer <Icon name="arrow-up-right" className="h-3.5 w-3.5" />
+            </a>
+          </div>
+        </div>
+      </section>
 
       <section className="section">
         <div className="container-x grid gap-8 lg:grid-cols-12">

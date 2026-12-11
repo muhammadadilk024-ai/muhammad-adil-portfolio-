@@ -7,10 +7,12 @@ import { Picker } from '../components/Picker.jsx'
 import { Chat } from '../components/Chat.jsx'
 import { Path } from '../components/Path.jsx'
 import { FaqList } from '../components/FaqList.jsx'
+import { OfferPopup } from '../components/OfferPopup.jsx'
 import { site } from '../data/site.js'
 import { services } from '../data/services.js'
 import { steps, quotes } from '../data/home.js'
 import { homeFaq } from '../data/faq.js'
+import { offer } from '../data/offer.js'
 import { graph, ids, person, employer, aatox, website, webPage, professionalService, faqPage } from '../seo/schema.js'
 
 const path = '/'
@@ -151,6 +153,58 @@ function Faq() {
   )
 }
 
+function Offer() {
+  return (
+    <section id="free-website" className="section scroll-mt-16 pt-0">
+      <div className="container-x">
+        <div className="grid gap-6 lg:grid-cols-12" data-reveal>
+          <div className="lg:col-span-7">
+            <div className="sheet relative p-6 sm:p-10">
+              <span className="note absolute -right-3 -top-3" style={{ '--rot': '4deg' }}>first {offer.spots} businesses</span>
+              <p className="eyebrow">for local businesses in Canada</p>
+              <h2 className="mt-2 max-w-xl text-3xl sm:text-4xl">A website for your business, with nothing to pay for the build.</h2>
+              <p className="mt-4 max-w-xl text-base text-ink/80">
+                If you run a local business and you are already on Google Business Profile or Google Maps, I build the
+                site and charge nothing for it. The first ten businesses pay ${offer.monthly} CAD a month for hosting and
+                domain, ${offer.standard} after that. The first month is due once your site is live.
+              </p>
+              <div className="mt-6 flex flex-wrap items-center gap-4">
+                <a href={offer.path} className="btn btn-primary">
+                  See the offer and register <Icon name="arrow-up-right" className="h-4 w-4" />
+                </a>
+                <span className="text-sm text-mute">Canada only · {offer.payment} · no deposit</span>
+              </div>
+            </div>
+          </div>
+          <div className="lg:col-span-5">
+            <div className="sheet sheet-sky h-full p-6 sm:p-8">
+              <p className="hand text-2xl text-leaf">what it costs</p>
+              <ul className="mt-4 space-y-4">
+                <li className="flex items-baseline justify-between gap-4 border-b border-ink/10 pb-4">
+                  <span className="text-base text-ink/85">First {offer.spots} businesses</span>
+                  <span className="text-2xl font-bold text-ink">${offer.monthly}<span className="text-sm font-semibold text-mute">/mo</span></span>
+                </li>
+                <li className="flex items-baseline justify-between gap-4 border-b border-ink/10 pb-4">
+                  <span className="text-base text-ink/85">Build</span>
+                  <span className="text-2xl font-bold text-leaf">free</span>
+                </li>
+                <li className="flex items-baseline justify-between gap-4">
+                  <span className="text-base text-ink/85">After the first {offer.spots}</span>
+                  <span className="text-2xl font-bold text-ink">${offer.standard}<span className="text-sm font-semibold text-mute">/mo</span></span>
+                </li>
+              </ul>
+              <p className="mt-4 text-sm text-ink/70">
+                Hosting, domain and HTTPS are inside the monthly price. No build fee, no deposit, and no charge until
+                the site is live and linked to your Google listing.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  )
+}
+
 function HomePage() {
   return (
     <Layout current={path}>
@@ -160,8 +214,10 @@ function HomePage() {
       <Feedback />
       <About />
       <HowItGoes />
+      <Offer />
       <Faq />
       <CtaBand />
+      <OfferPopup />
     </Layout>
   )
 }

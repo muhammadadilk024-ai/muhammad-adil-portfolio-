@@ -30,6 +30,7 @@ export const site = {
     '/hire-flutter-developer-canada/': '2026-12-11',
     '/hire-shopify-developer-canada/': '2026-12-11',
     '/hire-wordpress-developer-canada/': '2026-12-11',
+    '/free-website/': '2026-12-11',
     '/privacy/': '2026-12-06',
   },
   linkedin: 'https://www.linkedin.com/in/muhammad-adil-15aa61297/',
