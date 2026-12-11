@@ -2,10 +2,11 @@ import { Layout } from '../components/Layout.jsx'
 import { Icon } from '../components/Icons.jsx'
 import { PageHeader, SectionHeading, CtaBand } from '../components/Section.jsx'
 import { FaqList } from '../components/FaqList.jsx'
+import { HireLinks } from '../components/HireLinks.jsx'
 import { ContactForm } from '../components/ContactForm.jsx'
 import { site } from '../data/site.js'
 import { steps } from '../data/home.js'
-import { graph, ids, person, employer, website, webPage, breadcrumb, faqPage } from '../seo/schema.js'
+import { graph, ids, person, employer, website, webPage, breadcrumb, faqPage, hireService } from '../seo/schema.js'
 
 const path = '/hire-laravel-developer-canada/'
 const crumbs = [
@@ -73,12 +74,19 @@ export const meta = {
       name: 'Hire a Laravel developer in Canada',
       description: 'Laravel development for Canadian businesses by Muhammad Adil: platforms, quote forms, city pages and integrations.',
       type: 'WebPage',
-      extra: { about: { '@id': ids.person } },
+      extra: { about: { '@id': ids.person }, mainEntity: { '@id': `${site.url}${path}#service` } },
     }),
     person(),
     employer(),
     website(),
     breadcrumb(crumbs),
+    hireService({
+      path,
+      name: 'Laravel development',
+      serviceType: 'Laravel web application development',
+      description:
+        'Laravel platforms, quote forms, city pages and integrations, built and maintained by one developer. BC Scrap Cars is live as the proof.',
+    }),
     faqPage(faq, path),
   ),
 }
@@ -193,6 +201,8 @@ function HireLaravelPage() {
           </div>
         </div>
       </section>
+
+      <HireLinks current={path} />
 
       <CtaBand
         title="Need a Laravel developer who answers the phone?"

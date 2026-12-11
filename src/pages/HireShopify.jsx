@@ -2,10 +2,11 @@ import { Layout } from '../components/Layout.jsx'
 import { Icon } from '../components/Icons.jsx'
 import { PageHeader, SectionHeading, CtaBand } from '../components/Section.jsx'
 import { FaqList } from '../components/FaqList.jsx'
+import { HireLinks } from '../components/HireLinks.jsx'
 import { ContactForm } from '../components/ContactForm.jsx'
 import { site } from '../data/site.js'
 import { steps } from '../data/home.js'
-import { graph, ids, person, employer, website, webPage, breadcrumb, faqPage } from '../seo/schema.js'
+import { graph, ids, person, employer, website, webPage, breadcrumb, faqPage, hireService } from '../seo/schema.js'
 
 const path = '/hire-shopify-developer-canada/'
 const crumbs = [
@@ -73,12 +74,19 @@ export const meta = {
       name: 'Hire a Shopify developer in Canada',
       description: 'Shopify store development for Canadian businesses by Muhammad Adil: custom Liquid themes, store setup, checkout, speed and migrations.',
       type: 'WebPage',
-      extra: { about: { '@id': ids.person } },
+      extra: { about: { '@id': ids.person }, mainEntity: { '@id': `${site.url}${path}#service` } },
     }),
     person(),
     employer(),
     website(),
     breadcrumb(crumbs),
+    hireService({
+      path,
+      name: 'Shopify store development',
+      serviceType: 'Shopify theme development and store setup',
+      description:
+        'Custom Liquid themes, store and checkout setup, speed work and migrations. Gift King is live at giftking.ca.',
+    }),
     faqPage(faq, path),
   ),
 }
@@ -219,6 +227,8 @@ function HireShopifyPage() {
           </div>
         </div>
       </section>
+
+      <HireLinks current={path} />
 
       <CtaBand
         title="Need a store that sells?"

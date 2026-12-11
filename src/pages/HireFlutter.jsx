@@ -2,10 +2,11 @@ import { Layout } from '../components/Layout.jsx'
 import { Icon } from '../components/Icons.jsx'
 import { PageHeader, SectionHeading, CtaBand } from '../components/Section.jsx'
 import { FaqList } from '../components/FaqList.jsx'
+import { HireLinks } from '../components/HireLinks.jsx'
 import { ContactForm } from '../components/ContactForm.jsx'
 import { site } from '../data/site.js'
 import { steps } from '../data/home.js'
-import { graph, ids, person, employer, website, webPage, breadcrumb, faqPage } from '../seo/schema.js'
+import { graph, ids, person, employer, website, webPage, breadcrumb, faqPage, hireService } from '../seo/schema.js'
 
 const path = '/hire-flutter-developer-canada/'
 const crumbs = [
@@ -73,12 +74,19 @@ export const meta = {
       name: 'Hire a Flutter developer in Canada',
       description: 'Flutter app development for iOS and Android by Muhammad Adil: one codebase, native Android depth, encrypted storage and in-app AI.',
       type: 'WebPage',
-      extra: { about: { '@id': ids.person } },
+      extra: { about: { '@id': ids.person }, mainEntity: { '@id': `${site.url}${path}#service` } },
     }),
     person(),
     employer(),
     website(),
     breadcrumb(crumbs),
+    hireService({
+      path,
+      name: 'Flutter app development',
+      serviceType: 'Flutter mobile app development for iOS and Android',
+      description:
+        'Flutter apps for iOS and Android from one codebase, with native Android depth, encrypted local storage and in-app AI. KnowWhere is live on Google Play.',
+    }),
     faqPage(faq, path),
   ),
 }
@@ -220,6 +228,8 @@ function HireFlutterPage() {
           </div>
         </div>
       </section>
+
+      <HireLinks current={path} />
 
       <CtaBand
         title="Need a Flutter developer who ships?"

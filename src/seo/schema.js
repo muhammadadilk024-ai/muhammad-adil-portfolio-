@@ -137,6 +137,29 @@ export function professionalService(services) {
   }
 }
 
+/**
+ * The service a hire page sells, as a node an assistant or a crawler can read on its own:
+ * what it is, who provides it and where. One per hire page.
+ */
+export function hireService({ path, name, serviceType, description }) {
+  return {
+    '@type': 'Service',
+    '@id': `${U}${path}#service`,
+    name,
+    serviceType,
+    description,
+    provider: { '@id': ids.person },
+    areaServed: ['Canada', 'United States'],
+    availableChannel: {
+      '@type': 'ServiceChannel',
+      serviceUrl: `${U}${path}`,
+      servicePhone: site.phoneE164,
+      availableLanguage: ['en'],
+    },
+    url: `${U}${path}`,
+  }
+}
+
 export function itemList(items, path, name) {
   return {
     '@type': 'ItemList',
