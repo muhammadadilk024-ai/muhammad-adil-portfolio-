@@ -15,7 +15,7 @@ export function Testimonials({ id = 'testimonials', eyebrow = 'actual messages, 
                 <blockquote className="text-lg leading-snug text-ink sm:text-xl">{item.quote}</blockquote>
                 <figcaption className="mt-4 flex flex-wrap items-center gap-x-3 gap-y-1 text-sm text-mute">
                   <span className="hand text-xl text-leaf">{item.person || item.client}</span>
-                  <span>{item.client}</span>
+                  <span>{item.role}, {item.client}</span>
                   <span>{item.context}</span>
                   <a href={item.url} target="_blank" rel="noopener" className="link-arrow text-sm">
                     Open the site <Icon name="arrow-up-right" className="h-4 w-4" />
@@ -37,7 +37,7 @@ export function ProjectQuote({ item, className = '' }) {
     <figure className={`rounded-2xl bg-sky/70 p-4 ${className}`}>
       <blockquote className="text-sm text-ink">“{item.quote}”</blockquote>
       <figcaption className="hand mt-1 text-lg leading-none text-leaf">
-        {item.person ? `${item.person}, ${item.client}` : item.client}
+        {item.person ? `${item.person}, ${item.role ? item.role.toLowerCase() : item.client}` : item.client}
       </figcaption>
     </figure>
   )

@@ -18,7 +18,7 @@ export function Chat() {
             <p className="text-lg leading-snug text-ink sm:text-xl">{item.quote}</p>
           </div>
           <p className="ml-4 mt-1.5 text-xs text-mute">
-            {item.client}, {item.context},{' '}
+            {item.role}, {item.client}, {item.context},{' '}
             <a href={item.url} target="_blank" rel="noopener" className="link-inline">
               {domain(item.url)}
             </a>

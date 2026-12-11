@@ -199,7 +199,7 @@ function CaseStudyPage({ study }) {
         <Block eyebrow="client feedback" title="In their words">
           <figure className="bubble max-w-none" data-reveal>
             <blockquote className="text-lg text-ink sm:text-xl">{quote.quote}</blockquote>
-            <figcaption className="mt-4 text-sm text-mute"><span className="hand text-xl text-leaf">{quote.person || quote.client}</span>, {quote.client}, {quote.context}</figcaption>
+            <figcaption className="mt-4 text-sm text-mute"><span className="hand text-xl text-leaf">{quote.person || quote.client}</span>, {quote.role ? `${quote.role}, ` : ''}{quote.client}, {quote.context}</figcaption>
           </figure>
         </Block>
       )}
