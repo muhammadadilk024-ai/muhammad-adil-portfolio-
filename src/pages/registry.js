@@ -8,6 +8,7 @@ import hireLaravel from './HireLaravel.jsx'
 import hireFlutter from './HireFlutter.jsx'
 import hireShopify from './HireShopify.jsx'
 import hireWordPress from './HireWordPress.jsx'
+import hireAI from './HireAI.jsx'
 import freeWebsite from './FreeWebsite.jsx'
 import { caseStudyPages } from './CaseStudy.jsx'
 
@@ -23,6 +24,7 @@ export const pages = {
   '/hire-flutter-developer-canada/': hireFlutter,
   '/hire-shopify-developer-canada/': hireShopify,
   '/hire-wordpress-developer-canada/': hireWordPress,
+  '/hire-ai-developer-canada/': hireAI,
   '/free-website/': freeWebsite,
   '/privacy/': privacy,
 }

@@ -30,6 +30,7 @@ export const site = {
     '/hire-flutter-developer-canada/': '2026-12-11',
     '/hire-shopify-developer-canada/': '2026-12-11',
     '/hire-wordpress-developer-canada/': '2026-12-11',
+    '/hire-ai-developer-canada/': '2026-12-12',
     '/free-website/': '2026-12-11',
     '/privacy/': '2026-12-06',
   },

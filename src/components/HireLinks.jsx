@@ -22,9 +22,14 @@ const pages = [
     stack: 'WordPress',
     text: 'Custom coded themes and plugins, bilingual sites, WooCommerce.',
   },
+  {
+    href: '/hire-ai-developer-canada/',
+    stack: 'AI',
+    text: 'Voice, assistants and LLM features built into a real product.',
+  },
 ]
 
-/** Links the other hire pages from each one, so the four read as one set, not four dead ends. */
+/** Links the other hire pages from each one, so the set reads as one, not a row of dead ends. */
 export function HireLinks({ current }) {
   return (
     <section className="section border-t border-line">
@@ -37,7 +42,7 @@ export function HireLinks({ current }) {
               <a className="link-inline" href="/services/">see all services</a>.
             </p>
           </div>
-          <div className="grid gap-4 sm:grid-cols-3 lg:col-span-8">
+          <div className="grid gap-4 sm:grid-cols-2 xl:grid-cols-4 lg:col-span-8">
             {pages
               .filter((page) => page.href !== current)
               .map((page) => (
