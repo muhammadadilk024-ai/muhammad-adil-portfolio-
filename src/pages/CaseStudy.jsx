@@ -14,12 +14,13 @@ const hireLink = {
   knowwhere: { label: 'Hire a Flutter developer in Canada', href: '/hire-flutter-developer-canada/' },
   'bc-scrap-cars': { label: 'Hire a Laravel developer in Canada', href: '/hire-laravel-developer-canada/' },
   'sb-traworld': { label: 'Hire a WordPress developer in Canada', href: '/hire-wordpress-developer-canada/' },
+  'gift-king': { label: 'Hire a Shopify developer in Canada', href: '/hire-shopify-developer-canada/' },
 }
 
 function Facts({ study }) {
   const rows = [
     { label: 'status', value: study.status },
-    { label: 'my role', value: study.slug === 'knowwhere' ? 'Founder and sole developer (Aatox)' : study.slug === 'bc-scrap-cars' ? 'Solo developer at Tech Joint Solution' : 'Independent: brand, design, build, launch' },
+    { label: 'my role', value: study.role || (study.slug === 'knowwhere' ? 'Founder and sole developer (Aatox)' : study.slug === 'bc-scrap-cars' ? 'Solo developer at Tech Joint Solution' : 'Independent: brand, design, build, launch') },
     { label: 'stack', value: study.stack.join(', ') },
   ]
   return (

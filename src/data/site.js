@@ -26,6 +26,7 @@ export const site = {
     '/projects/knowwhere/': '2026-12-07',
     '/projects/bc-scrap-cars/': '2026-12-07',
     '/projects/sb-traworld/': '2026-12-11',
+    '/projects/gift-king/': '2026-12-13',
     '/hire-laravel-developer-canada/': '2026-12-11',
     '/hire-flutter-developer-canada/': '2026-12-11',
     '/hire-shopify-developer-canada/': '2026-12-11',

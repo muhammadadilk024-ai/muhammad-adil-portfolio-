@@ -20,6 +20,7 @@ export default defineConfig({
         knowwhere: resolve(root, 'projects/knowwhere/index.html'),
         bcScrapCars: resolve(root, 'projects/bc-scrap-cars/index.html'),
         sbTraworld: resolve(root, 'projects/sb-traworld/index.html'),
+        giftKing: resolve(root, 'projects/gift-king/index.html'),
         contact: resolve(root, 'contact/index.html'),
         hireLaravel: resolve(root, 'hire-laravel-developer-canada/index.html'),
         hireFlutter: resolve(root, 'hire-flutter-developer-canada/index.html'),

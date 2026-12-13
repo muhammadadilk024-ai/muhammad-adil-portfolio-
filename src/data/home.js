@@ -46,6 +46,7 @@ export const offers = [
     line: 'A store that is easy to buy from on a phone and easy for you to run on a Tuesday afternoon.',
     bullets: ['WooCommerce, Shopify or a custom Laravel store', 'Catalogue structure, filters and product pages that sell', 'Payments, accounts, reviews and order flows that just work', 'Speed and SEO basics built in from day one'],
     proof: [
+      { name: 'Gift King', href: '/projects/gift-king/' },
       { name: 'Beauty Supply Call', href: 'https://beautysupplycall.com/' },
       { name: 'Lavish Bath', href: 'https://lavishbathcalgary.ca/' },
     ],

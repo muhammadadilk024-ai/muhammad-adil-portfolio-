@@ -23,6 +23,7 @@ export const projects = [
     role: own,
     delivered: ['Shopify theme', 'Product and cart templates', 'Wishlist', 'Checkout setup', 'Launch'],
     stack: ['Shopify', 'Liquid', 'CSS', 'JavaScript'],
+    caseStudy: true,
   },
   {
     slug: 'naasaa',
