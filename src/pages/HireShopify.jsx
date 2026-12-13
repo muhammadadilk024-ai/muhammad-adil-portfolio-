@@ -128,6 +128,7 @@ function HireShopifyPage() {
               </p>
               <p className="mt-4 flex flex-wrap gap-x-5 gap-y-2 text-base">
                 <a className="link-inline" href="https://giftking.ca/" target="_blank" rel="noopener">Open giftking.ca</a>
+                <a className="link-inline" href="/projects/gift-king/">Read the Gift King case study</a>
                 <a className="link-inline" href="/projects/">See it with the other client work</a>
               </p>
             </article>

@@ -162,6 +162,53 @@ export const caseStudies = [
     width: 1280,
     height: 800,
   },
+  {
+    slug: 'gift-king',
+    path: '/projects/gift-king/',
+    name: 'Gift King',
+    kicker: 'Client work, Shopify, two products',
+    title: 'Gift King Case Study: Custom Shopify Store for a Canadian Brand',
+    description:
+      'Gift King: a custom Shopify theme for a two-product Canadian store, with an eight-size variant selector, a wishlist and a full checkout setup.',
+    h1: 'Gift King: a Shopify store where the product page does the selling',
+    status: 'Live and open for orders',
+    url: 'https://giftking.ca/',
+    urlLabel: 'giftking.ca',
+    role: 'Independent: design, build and launch',
+    summary:
+      'A Shopify store for a small Canadian brand with two products: an adjustable wrist brace in eight sizes and a belt bag. Custom theme, a wishlist, and a checkout that takes Shop Pay, Apple Pay, cards and PayPal.',
+    challenge:
+      'A two-product store has no catalogue to hide behind. Every visitor lands on a product page, so that page has to carry the whole sale on its own: what the product is, which size to take when there is no fitting room, what delivery costs, and what happens if it does not fit. The wrist brace alone comes in eight combinations of hand and size.',
+    built: [
+      'A custom Shopify theme instead of an off-the-shelf one, with the storefront styled to the brand.',
+      'A product page for the wrist brace with eight variants, left or right hand and sizes S to XL, so the buyer picks a fit rather than guessing.',
+      'A single-variant product page for the belt bag, with both products priced in Canadian dollars.',
+      'A wishlist on the storefront, so a shopper can keep an item and come back to it later.',
+      'Checkout set up for Shop Pay, Apple Pay, Google Pay, Visa, Mastercard, American Express and PayPal.',
+      'Shipping and returns written into the storefront: complimentary shipping on orders over $45 and returns accepted within 30 days of delivery.',
+      'Launch on giftking.ca, on the client\'s own Shopify account.',
+    ],
+    flow: [
+      { label: 'Choose the fit', detail: 'Left or right hand, S to XL' },
+      { label: 'Product page', detail: 'What it is, what it costs, how it ships' },
+      { label: 'Checkout', detail: 'Shop Pay, Apple Pay, cards, PayPal' },
+    ],
+    notes: [
+      'Two products, one of them in eight sizes. There is no category page to wander through, so the product page has to answer sizing, delivery and returns by itself.',
+      'The live product page carries product structured data with one offer per size, so price and availability are readable by search engines.',
+      'Returns are accepted within 30 days of delivery, with one detail the return policy states plainly: a wrist brace that has been worn is not eligible for a change of mind return, for hygiene reasons.',
+    ],
+    result:
+      'Live at giftking.ca: two products, eight size combinations on the wrist brace, a wishlist, complimentary shipping on orders over $45, returns within 30 days of delivery, and checkout through Shop Pay, Apple Pay, Google Pay, cards and PayPal. Both products are in stock and available to order today. No traffic or sales figures are claimed here, because the store does not publish them.',
+    checked:
+      'Checked 13 Dec 2026 — the store loads, both products are in stock, the eight variants and the wishlist are present, and the shipping, returns and payment terms above are the ones the live store states.',
+    stack: ['Shopify', 'Liquid', 'CSS', 'JavaScript'],
+    related: ['sb-traworld', 'bc-scrap-cars'],
+    image: '/images/projects/spotlight/gift-king.webp',
+    imageAlt: 'Homepage of giftking.ca, a Shopify store for everyday essentials built by Muhammad Adil',
+    width: 1280,
+    height: 800,
+  },
 ]
 
 export const caseStudyBySlug = (slug) => caseStudies.find((c) => c.slug === slug)

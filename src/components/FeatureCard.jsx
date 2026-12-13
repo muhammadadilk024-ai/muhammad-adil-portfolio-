@@ -20,7 +20,7 @@ export function FeatureCard({ study, index = 0, wide = false }) {
 
   return (
     <article
-      className={`sheet sheet-hover group overflow-hidden ${wide ? 'lg:col-span-12 lg:grid lg:grid-cols-2 lg:items-center' : index === 0 ? 'lg:col-span-7' : 'lg:col-span-5'}`}
+      className={`sheet sheet-hover group overflow-hidden ${wide ? 'lg:col-span-12 lg:grid lg:grid-cols-2 lg:items-center' : index % 2 === 0 ? 'lg:col-span-7' : 'lg:col-span-5'}`}
       data-reveal
       style={{ '--d': `${(index % 3) * 100}ms` }}
     >

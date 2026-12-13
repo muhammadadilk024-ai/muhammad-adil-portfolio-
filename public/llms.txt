@@ -8,10 +8,11 @@ Contact: adil@muhammadadil.cloud
 ## Pages
 
 - [Home](https://muhammadadil.cloud/): overview, selected work, services, how he works, FAQ
-- [Projects and case studies](https://muhammadadil.cloud/projects/): twelve client projects with roles, plus three case studies
+- [Projects and case studies](https://muhammadadil.cloud/projects/): twelve client projects with roles, plus four case studies
 - [KnowWhere case study](https://muhammadadil.cloud/projects/knowwhere/): voice first memory app built with Flutter, Kotlin, Gemini Live and a Cloudflare Worker, live on Google Play. Logo and Android home screen at https://muhammadadil.cloud/projects/knowwhere/#gallery
 - [BC Scrap Cars case study](https://muhammadadil.cloud/projects/bc-scrap-cars/): Laravel lead generation site with 12 city pages and structured data
 - [SB TraWorld case study](https://muhammadadil.cloud/projects/sb-traworld/): bilingual (English and German) WordPress travel platform
+- [Gift King case study](https://muhammadadil.cloud/projects/gift-king/): custom Shopify theme for a two-product Canadian store, eight size variants on the wrist brace, a wishlist, checkout with Shop Pay, Apple Pay, cards and PayPal, complimentary shipping over $45 and returns within 30 days of delivery
 - [Services](https://muhammadadil.cloud/services/): custom web platforms, AI apps and agents, mobile apps, ecommerce, SEO and performance
 - [Hire a Laravel developer in Canada](https://muhammadadil.cloud/hire-laravel-developer-canada/): what a Laravel build includes, the BC Scrap Cars proof, how a project runs, FAQ and contact
 - [Hire a Flutter developer in Canada](https://muhammadadil.cloud/hire-flutter-developer-canada/): one codebase for iOS and Android, native Android depth, in-app AI, KnowWhere on Google Play as the proof, FAQ and contact
