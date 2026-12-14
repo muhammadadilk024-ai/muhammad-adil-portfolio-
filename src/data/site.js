@@ -18,8 +18,8 @@ export const site = {
   updated: '2026-12-11',
   // Pages changed since then. Schema dateModified reads these; keep public/sitemap.xml lastmod in step.
   pageUpdated: {
-    '/': '2026-12-11',
-    '/projects/': '2026-12-11',
+    '/': '2026-12-14',
+    '/projects/': '2026-12-14',
     '/services/': '2026-12-11',
     '/about/': '2026-12-11',
     '/contact/': '2026-12-06',
@@ -27,6 +27,7 @@ export const site = {
     '/projects/bc-scrap-cars/': '2026-12-07',
     '/projects/sb-traworld/': '2026-12-11',
     '/projects/gift-king/': '2026-12-13',
+    '/projects/property-movers/': '2026-12-14',
     '/hire-laravel-developer-canada/': '2026-12-11',
     '/hire-flutter-developer-canada/': '2026-12-11',
     '/hire-shopify-developer-canada/': '2026-12-11',

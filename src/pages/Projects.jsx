@@ -8,6 +8,7 @@ import { caseStudies } from '../data/caseStudies.js'
 import { graph, person, website, webPage, breadcrumb, itemList } from '../seo/schema.js'
 
 const path = '/projects/'
+const studyWord = ['zero', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten'][caseStudies.length] || String(caseStudies.length)
 const crumbs = [
   { name: 'Home', path: '/' },
   { name: 'Projects', path },
@@ -18,7 +19,7 @@ export const meta = {
   title: 'Projects & Case Studies: Laravel, WordPress, Flutter | Muhammad Adil',
   ogTitle: 'Projects and case studies by Muhammad Adil',
   description:
-    `${ProjectCount} live client projects and four case studies by Muhammad Adil: Laravel, Shopify, bilingual WordPress and a Flutter voice app.`,
+    `${ProjectCount} live client projects and ${studyWord} case studies by Muhammad Adil: Laravel, Shopify, bilingual WordPress, custom PHP and a Flutter voice app.`,
   schema: graph(
     webPage({ path, name: 'Projects and case studies by Muhammad Adil', description: 'Live client projects and case studies: Laravel, WordPress, WooCommerce and Flutter work by Muhammad Adil.', type: 'CollectionPage' }),
     itemList(
@@ -41,14 +42,14 @@ function ProjectsPage() {
       <PageHeader
         crumbs={crumbs}
         eyebrow="all of it, with my exact role"
-        title={`${ProjectCount} client sites you can open, four stories in depth`}
+        title={`${ProjectCount} client sites you can open, ${studyWord} stories in depth`}
         lead="Every card says what I built and whether I did it alone or as part of the Tech Joint Solution team. The live sites are one click away, so you can judge the work yourself."
         note={`all ${projectCount} are live right now`}
       />
 
       <section className="section pt-0">
         <div className="container-x">
-          <SectionHeading eyebrow="the four with a story" title="Case studies" />
+          <SectionHeading eyebrow={`the ${studyWord} with a story`} title="Case studies" />
           <div className="mt-10 grid gap-6 lg:grid-cols-12">
             {caseStudies.map((study, index) => (
               <FeatureCard key={study.slug} study={study} index={index} wide={caseStudies.length % 2 === 1 && index === caseStudies.length - 1} />

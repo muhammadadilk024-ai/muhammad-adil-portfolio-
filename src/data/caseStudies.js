@@ -1,6 +1,6 @@
 import { site } from './site.js'
 
-// Three projects in depth. Facts only: what the live product shows or what was actually built.
+// Projects in depth. Facts only: what the live product shows or what was actually built.
 export const caseStudies = [
   {
     slug: 'knowwhere',
@@ -206,6 +206,56 @@ export const caseStudies = [
     related: ['sb-traworld', 'bc-scrap-cars'],
     image: '/images/projects/spotlight/gift-king.webp',
     imageAlt: 'Homepage of giftking.ca, a Shopify store for everyday essentials built by Muhammad Adil',
+    width: 1280,
+    height: 800,
+  },
+  {
+    slug: 'property-movers',
+    path: '/projects/property-movers/',
+    name: 'Property Movers',
+    kicker: 'Client work, custom PHP and JavaScript, local lead generation',
+    title: 'Property Movers Case Study: A Removals Site With a 60 Second Estimate',
+    description:
+      'Property Movers by Muhammad Adil: a removals site in Crawley, UK, with a postcode estimate calculator, a WhatsApp handoff and a private lead admin.',
+    h1: 'Property Movers: from two postcodes to a moving estimate in about a minute',
+    status: 'Live in Crawley, West Sussex',
+    url: 'https://propertymoversuk.com/',
+    urlLabel: 'propertymoversuk.com',
+    role: 'Independent: brand, design, build and launch',
+    summary:
+      'A removals and clearance website for an owner-run business in Crawley, UK. Visitors enter their name, phone and two postcodes, see a guide price straight away, and send the whole job to WhatsApp with one tap.',
+    challenge:
+      'Most moving quotes start with a form full of questions about van sizes, floors and hours. Property Movers wanted to answer the first question a customer actually asks, what will it cost, in under a minute, and then hand a complete enquiry to the owner on WhatsApp.',
+    built: [
+      'Brand, logo, UI and UX design for a site built around the estimate, not around a brochure.',
+      'A four-field quote calculator: name, phone, pick-up postcode and drop-off postcode. Distances come from postcodes.io, a free UK postcode lookup with no key to buy.',
+      'A transparent price guide: every move starts at £350 including the van and the first 10 miles, then £2.50 for each mile after that. Straight-line distance between the two postcodes is scaled by 1.25 to approximate road miles, and the result is shown as "From £..." with the miles and a reference number.',
+      'A WhatsApp handoff that opens with the reference, name, phone, both postcodes, the distance and the website estimate already written out, so the customer only presses send. The same reference is used when they choose to call instead.',
+      'A PHP backend that saves every estimate with its reference and the channel used (estimate, WhatsApp or phone), behind a private admin page kept out of search engines by robots.txt.',
+      'MovingCompany structured data with the business address, service areas, founder name and opening hours, plus a sitemap and page titles and descriptions written for local searches.',
+    ],
+    flow: [
+      { label: 'Two postcodes', detail: 'Name, phone, pick-up and drop-off' },
+      { label: 'Distance and guide price', detail: 'From £350, then £2.50 a mile after 10' },
+      { label: 'WhatsApp with the details', detail: 'Reference, route, miles and estimate filled in' },
+    ],
+    side: [
+      { label: 'Private lead admin', detail: 'Every estimate saved with its reference and channel' },
+      { label: 'MovingCompany schema', detail: 'Address, areas, hours and founder in structured data' },
+    ],
+    notes: [
+      'It is a guide price by design: the website knows the distance, while the owner confirms the fixed price once they know what is moving. Customers can also type the mileage themselves if a postcode is not found.',
+      'The site covers Crawley and the surrounding towns across Sussex, Surrey and London, with a dedicated quote page and a 13-question FAQ that answers insurance, parking, stairs and cancellation questions before the call.',
+      'The estimate is free and nothing is taken online. Most customers pay by bank transfer or card on the day, once the last item is in.',
+    ],
+    stack: ['JavaScript', 'PHP', 'postcodes.io API', 'WhatsApp handoff', 'Structured data', 'Local SEO'],
+    result:
+      'Live at propertymoversuk.com: an estimate that turns two postcodes into a route, a mileage and a guide price from £350, then walks the visitor into WhatsApp with every detail already filled in. The owner gets the enquiry and the estimate saved under the same reference.',
+    checked:
+      'Checked 14 Dec 2026 — the site, quote page and FAQ load, the estimate script uses postcodes.io with a £350 minimum and £2.50 a mile after 10 miles, and the MovingCompany structured data is live. No test estimate was submitted.',
+    related: ['gift-king', 'bc-scrap-cars'],
+    image: '/images/projects/spotlight/property-movers.webp',
+    imageAlt: 'Homepage of propertymoversuk.com, a removals and clearance site with a 60 second postcode estimate',
     width: 1280,
     height: 800,
   },
