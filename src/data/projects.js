@@ -144,6 +144,7 @@ export const projects = [
     role: own,
     delivered: ['Logo', 'UI and UX design', 'Estimate calculator', 'WhatsApp handoff', 'PHP backend and admin page', 'Structured data', 'Launch'],
     stack: ['JavaScript', 'PHP', 'postcodes.io API', 'Local SEO'],
+    caseStudy: true,
   },
   {
     slug: 'fusionfora',
