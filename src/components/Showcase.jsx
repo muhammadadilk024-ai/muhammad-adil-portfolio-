@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useRef, useState, useSyncExternalStore } from 'react'
 import { projects, ProjectCount } from '../data/projects.js'
 import { caseStudyBySlug } from '../data/caseStudies.js'
+import { withheldBySlug } from '../data/withheld.js'
 import { Icon } from './Icons.jsx'
 import { finePointer, reduceMotion, useInView, usePointerVars } from './hooks.js'
 
@@ -8,29 +9,34 @@ const AUTO_MS = 5200 // how long a print stays on top while the pile plays by it
 const TOSS = 64 // pixels of sideways drag before a print is thrown off the pile
 
 const app = caseStudyBySlug('knowwhere')
-const sites = projects.map((project) => ({
-  slug: project.slug,
-  name: project.name,
-  type: project.type,
-  summary: project.summary,
-  role: project.role,
-  stack: project.stack,
-  note: project.note,
-  tint: project.tint,
-  image: project.image,
-  width: project.width,
-  height: project.height,
-  contain: project.fit === 'contain',
-  background: project.background,
-  thumb: project.image.replace(/\.webp$/, '-thumb.webp'),
-  caption: project.domain,
-  live: true,
-  href: project.caseStudy ? `/projects/${project.slug}/` : project.url,
-  external: !project.caseStudy,
-  url: project.url,
-  urlLabel: project.domain,
-  caseStudy: Boolean(project.caseStudy),
-}))
+const sites = projects.map((project) => {
+  const withheld = Boolean(withheldBySlug(project.slug))
+  return {
+    slug: project.slug,
+    name: project.name,
+    type: project.type,
+    summary: project.summary,
+    role: project.role,
+    stack: project.stack,
+    note: project.note,
+    tint: project.tint,
+    image: project.image,
+    width: project.width,
+    height: project.height,
+    contain: project.fit === 'contain',
+    background: project.background,
+    thumb: project.image.replace(/\.webp$/, '-thumb.webp'),
+    caption: project.domain,
+    live: !withheld,
+    withheld,
+    // A withheld site with no case study has nowhere to send a click, so its print is not a link.
+    href: project.caseStudy ? `/projects/${project.slug}/` : withheld ? null : project.url,
+    external: !project.caseStudy && !withheld,
+    url: project.url,
+    urlLabel: project.domain,
+    caseStudy: Boolean(project.caseStudy),
+  }
+})
 const knowwhere = {
   slug: app.slug,
   name: app.name,
@@ -83,59 +89,70 @@ const place = (index, active) => {
 function Print({ item, index, active, dir, show, near, onBringUp }) {
   const pos = place(index, active)
   const top = pos === '0'
+  const inner = (
+    <>
+      <div
+        className={`print-pic ${item.contain ? 'is-contain' : ''}`}
+        style={{ backgroundColor: item.background, backgroundImage: near && !item.contain && !item.app ? `url(${item.thumb})` : undefined }}
+      >
+        {item.app ? (
+          // The same tile as AppHero in Gallery.jsx, drawn here so the home page does not load the gallery script.
+          <div className="app-hero app-tile">
+            <div className="app-hero-phone">
+              <img src={app.shot.src} srcSet={app.shot.srcSet} sizes="(min-width: 640px) 13rem, 46vw" alt={app.shot.alt} width={app.shot.width} height={app.shot.height} loading="lazy" decoding="async" draggable={false} />
+            </div>
+            <img className="app-hero-logo" src={app.logo.src} srcSet={app.logo.srcSet} sizes="7rem" alt={app.logo.alt} width={app.logo.width} height={app.logo.height} loading="lazy" decoding="async" draggable={false} />
+          </div>
+        ) : (
+          show && (
+            <img
+              src={item.image}
+              srcSet={`${item.image.replace(/\.webp$/, '-720.webp')} 720w, ${item.image} ${item.width}w`}
+              sizes="(min-width: 1024px) 34rem, 88vw"
+              alt={`Homepage of ${item.urlLabel}, ${item.type.toLowerCase()} built by Muhammad Adil`}
+              width={item.width}
+              height={item.height}
+              loading="lazy"
+              decoding="async"
+              draggable={false}
+            />
+          )
+        )}
+      </div>
+      <div className="print-caption">
+        <span className="hand">{item.caption}</span>
+        {item.withheld ? <span className="print-withheld">link withheld</span> : item.live && <span className="print-live">live</span>}
+      </div>
+      <span className="sr-only">
+        {item.name}, {item.type.toLowerCase()}
+      </span>
+      {item.note && (
+        <span className="note print-note" aria-hidden="true">
+          {item.note}
+        </span>
+      )}
+    </>
+  )
   return (
     <div className="print" data-pos={pos} style={{ '--dir': dir, '--land': top ? 2 : pos === '1' ? 1 : 0 }} role="group" aria-label={`${item.name}, ${index + 1} of ${n}`} aria-hidden={top ? undefined : 'true'}>
-      <a
-        className="print-inner"
-        href={item.href}
-        target={item.external ? '_blank' : undefined}
-        rel={item.external ? 'noopener' : undefined}
-        tabIndex={top ? 0 : -1}
-        draggable={false}
-        data-cursor={top ? (item.external ? 'Open site' : 'Case study') : undefined}
-        onClick={top ? undefined : (event) => onBringUp(event, index)}
-      >
-        <div
-          className={`print-pic ${item.contain ? 'is-contain' : ''}`}
-          style={{ backgroundColor: item.background, backgroundImage: near && !item.contain && !item.app ? `url(${item.thumb})` : undefined }}
+      {item.href ? (
+        <a
+          className="print-inner"
+          href={item.href}
+          target={item.external ? '_blank' : undefined}
+          rel={item.external ? 'noopener' : undefined}
+          tabIndex={top ? 0 : -1}
+          draggable={false}
+          data-cursor={top ? (item.external ? 'Open site' : 'Case study') : undefined}
+          onClick={top ? undefined : (event) => onBringUp(event, index)}
         >
-          {item.app ? (
-            // The same tile as AppHero in Gallery.jsx, drawn here so the home page does not load the gallery script.
-            <div className="app-hero app-tile">
-              <div className="app-hero-phone">
-                <img src={app.shot.src} srcSet={app.shot.srcSet} sizes="(min-width: 640px) 13rem, 46vw" alt={app.shot.alt} width={app.shot.width} height={app.shot.height} loading="lazy" decoding="async" draggable={false} />
-              </div>
-              <img className="app-hero-logo" src={app.logo.src} srcSet={app.logo.srcSet} sizes="7rem" alt={app.logo.alt} width={app.logo.width} height={app.logo.height} loading="lazy" decoding="async" draggable={false} />
-            </div>
-          ) : (
-            show && (
-              <img
-                src={item.image}
-                srcSet={`${item.image.replace(/\.webp$/, '-720.webp')} 720w, ${item.image} ${item.width}w`}
-                sizes="(min-width: 1024px) 34rem, 88vw"
-                alt={`Homepage of ${item.urlLabel}, ${item.type.toLowerCase()} built by Muhammad Adil`}
-                width={item.width}
-                height={item.height}
-                loading="lazy"
-                decoding="async"
-                draggable={false}
-              />
-            )
-          )}
+          {inner}
+        </a>
+      ) : (
+        <div className="print-inner" data-cursor={top ? 'Case study' : undefined} onClick={top ? undefined : (event) => onBringUp(event, index)}>
+          {inner}
         </div>
-        <div className="print-caption">
-          <span className="hand">{item.caption}</span>
-          {item.live && <span className="print-live">live</span>}
-        </div>
-        <span className="sr-only">
-          {item.name}, {item.type.toLowerCase()}
-        </span>
-        {item.note && (
-          <span className="note print-note" aria-hidden="true">
-            {item.note}
-          </span>
-        )}
-      </a>
+      )}
     </div>
   )
 }
@@ -155,15 +172,17 @@ function Info({ item, on }) {
         ))}
       </ul>
       <div className="mt-6 flex flex-wrap items-center gap-x-4 gap-y-3 sm:gap-x-6">
-        {item.caseStudy ? (
-          <>
-            <a href={item.href} className="btn btn-paper max-sm:min-h-[2.9rem] max-sm:px-5">
-              Read the case study
-            </a>
-            <a href={item.url} target="_blank" rel="noopener" className="link-arrow text-sm">
-              {item.urlLabel} <Icon name="arrow-up-right" className="h-4 w-4" />
-            </a>
-          </>
+        {item.caseStudy && (
+          <a href={item.href} className="btn btn-paper max-sm:min-h-[2.9rem] max-sm:px-5">
+            Read the case study
+          </a>
+        )}
+        {item.withheld ? (
+          <span className="text-sm text-paper/70">Live link temporarily withheld while the client site is cleaned up</span>
+        ) : item.caseStudy ? (
+          <a href={item.url} target="_blank" rel="noopener" className="link-arrow text-sm">
+            {item.urlLabel} <Icon name="arrow-up-right" className="h-4 w-4" />
+          </a>
         ) : (
           <a href={item.url} target="_blank" rel="noopener" className="btn btn-paper">
             Open the live site <Icon name="arrow-up-right" className="h-4 w-4" />
@@ -331,7 +350,7 @@ export function Showcase() {
     >
       <div className="show-head">
         <p className="eyebrow" data-reveal>
-          flick through them. every one is live.
+          flick through them. built and shipped.
         </p>
         <h2 className="mt-2 text-4xl sm:text-5xl lg:text-[2.9rem]" data-reveal>
           {ProjectCount} client sites and one app, built end to end.

@@ -7,6 +7,7 @@ import { Gallery, AppHero } from '../components/Gallery.jsx'
 import { caseStudies, caseStudyBySlug } from '../data/caseStudies.js'
 import { site } from '../data/site.js'
 import { testimonialFor } from '../data/testimonials.js'
+import { withheldBySlug, withheldNote } from '../data/withheld.js'
 import { graph, ids, person, aatox, website, webPage, breadcrumb, softwareApp, imageObject } from '../seo/schema.js'
 
 // Where a case study has an obvious next step for a client, point it at the matching hire page.
@@ -18,8 +19,9 @@ const hireLink = {
 }
 
 function Facts({ study }) {
+  const withheld = withheldBySlug(study.slug)
   const rows = [
-    { label: 'status', value: study.status },
+    { label: 'status', value: withheld ? `${study.status}, link temporarily withheld` : study.status },
     { label: 'my role', value: study.role || (study.slug === 'knowwhere' ? 'Founder and sole developer (Aatox)' : study.slug === 'bc-scrap-cars' ? 'Solo developer at Tech Joint Solution' : 'Independent: brand, design, build, launch') },
     { label: 'stack', value: study.stack.join(', ') },
   ]
@@ -39,12 +41,15 @@ function Facts({ study }) {
             {study.storeLabel} <Icon name="arrow-up-right" className="h-4 w-4" />
           </a>
         )}
-        {study.url && (
+        {study.url && !withheld && (
           <a href={study.url} target="_blank" rel="noopener" className={`btn btn-sm ${study.storeUrl ? 'btn-secondary' : 'btn-ink'}`}>
             {study.storeUrl ? study.urlLabel : `Open ${study.urlLabel}`} <Icon name="arrow-up-right" className="h-4 w-4" />
           </a>
         )}
       </div>
+      {withheld && (
+        <p className="mt-5 border-l-2 border-leaf pl-4 text-sm text-mute">{withheldNote(withheld)}</p>
+      )}
     </div>
   )
 }

@@ -202,9 +202,9 @@ function Proof() {
       <div className="container-x grid gap-8 lg:grid-cols-12 lg:items-center">
         <div className="lg:col-span-4">
           <SectionHeading
-            eyebrow="already live"
+            eyebrow="built for local businesses"
             title="Sites like the one you would get"
-            intro="Real local businesses, built by the same person, openable in one click."
+            intro="Real local businesses, built by the same person."
           />
           <div className="mt-5 flex flex-wrap gap-x-6 gap-y-3">
             <a href="/projects/" className="link-arrow">See all twelve</a>

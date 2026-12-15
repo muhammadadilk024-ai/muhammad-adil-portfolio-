@@ -6,9 +6,11 @@ import { HireLinks } from '../components/HireLinks.jsx'
 import { ContactForm } from '../components/ContactForm.jsx'
 import { site } from '../data/site.js'
 import { steps } from '../data/home.js'
+import { withheldBySlug, withheldNote } from '../data/withheld.js'
 import { graph, ids, person, employer, website, webPage, breadcrumb, faqPage, hireService } from '../seo/schema.js'
 
 const path = '/hire-laravel-developer-canada/'
+const proofWithheld = withheldBySlug('bc-scrap-cars')
 const crumbs = [
   { name: 'Home', path: '/' },
   { name: 'Services', path: '/services/' },
@@ -85,7 +87,7 @@ export const meta = {
       name: 'Laravel development',
       serviceType: 'Laravel web application development',
       description:
-        'Laravel platforms, quote forms, city pages and integrations, built and maintained by one developer. BC Scrap Cars is live as the proof.',
+        'Laravel platforms, quote forms, city pages and integrations, built and maintained by one developer. The BC Scrap Cars case study walks through a Laravel build with a quote form and 12 city pages.',
     }),
     faqPage(faq, path),
   ),
@@ -116,7 +118,7 @@ function HireLaravelPage() {
       <section className="section border-t border-line">
         <div className="container-x grid gap-10 lg:grid-cols-12">
           <div className="lg:col-span-4">
-            <SectionHeading eyebrow="proof, not promises" title="Laravel work you can open" />
+            <SectionHeading eyebrow="proof, not promises" title="A Laravel build, start to finish" />
           </div>
           <div className="lg:col-span-8">
             <article className="sheet p-6 sm:p-8" data-reveal>
@@ -127,12 +129,14 @@ function HireLaravelPage() {
               </p>
               <p className="mt-4 flex flex-wrap gap-x-5 gap-y-2 text-base">
                 <a className="link-inline" href="/projects/bc-scrap-cars/">Read the case study</a>
-                <a className="link-inline" href="https://bcscrapcars.com/" target="_blank" rel="noopener">Open the live site</a>
               </p>
+              {proofWithheld && (
+                <p className="mt-4 border-l-2 border-leaf pl-4 text-sm text-mute">{withheldNote(proofWithheld)}</p>
+              )}
             </article>
             <p className="mt-4 text-base text-mute">
-              Other live client work sits on <a className="link-inline" href="/projects/">the projects page</a>: ecommerce stores,
-              bilingual WordPress platforms and a Flutter app. Every link there opens.
+              More client work sits on <a className="link-inline" href="/projects/">the projects page</a>: ecommerce stores,
+              bilingual WordPress platforms and a Flutter app.
             </p>
           </div>
         </div>

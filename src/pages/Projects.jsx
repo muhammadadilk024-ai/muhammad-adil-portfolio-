@@ -3,12 +3,15 @@ import { PageHeader, SectionHeading, CtaBand } from '../components/Section.jsx'
 import { FeatureCard } from '../components/FeatureCard.jsx'
 import { ProjectCard } from '../components/ProjectCard.jsx'
 import { site } from '../data/site.js'
-import { projects, projectCount, ProjectCount } from '../data/projects.js'
+import { projects, ProjectCount } from '../data/projects.js'
 import { caseStudies } from '../data/caseStudies.js'
+import { withheldSites, withheldBySlug } from '../data/withheld.js'
 import { graph, person, website, webPage, breadcrumb, itemList } from '../seo/schema.js'
 
 const path = '/projects/'
-const studyWord = ['zero', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten'][caseStudies.length] || String(caseStudies.length)
+const words = ['zero', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten', 'eleven', 'twelve']
+const studyWord = words[caseStudies.length] || String(caseStudies.length)
+const withheldWord = words[Object.keys(withheldSites).length] || String(Object.keys(withheldSites).length)
 const crumbs = [
   { name: 'Home', path: '/' },
   { name: 'Projects', path },
@@ -25,7 +28,15 @@ export const meta = {
     itemList(
       [
         ...caseStudies.map((study) => ({ name: `${study.name} case study`, href: `${site.url}${study.path}` })),
-        ...projects.map((project) => ({ name: project.name, href: project.url })),
+        // A withheld site is listed by its case study when it has one, otherwise by this page, never by its live URL.
+        ...projects.map((project) => ({
+          name: project.name,
+          href: withheldBySlug(project.slug)
+            ? project.caseStudy
+              ? `${site.url}/projects/${project.slug}/`
+              : `${site.url}${path}`
+            : project.url,
+        })),
       ],
       path,
       'Projects by Muhammad Adil',
@@ -42,9 +53,9 @@ function ProjectsPage() {
       <PageHeader
         crumbs={crumbs}
         eyebrow="all of it, with my exact role"
-        title={`${ProjectCount} client sites you can open, ${studyWord} stories in depth`}
-        lead="Every card says what I built and whether I did it alone or as part of the Tech Joint Solution team. The live sites are one click away, so you can judge the work yourself."
-        note={`all ${projectCount} are live right now`}
+        title={`${ProjectCount} client projects, ${studyWord} stories in depth`}
+        lead="Every card says what I built and whether I did it alone or as part of the Tech Joint Solution team. Where a live link is temporarily withheld while a client site is cleaned up, the card says so."
+        note={`${withheldWord} live links temporarily withheld`}
       />
 
       <section className="section pt-0">

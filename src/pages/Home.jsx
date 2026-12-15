@@ -80,7 +80,7 @@ function Feedback() {
   return (
     <section id="testimonials" className="section scroll-mt-16 bg-sky/60">
       <div className="container-x">
-        <SectionHeading eyebrow="actual messages, unedited" title="What clients say after launch" intro="Four clients, four live sites you can open. Their words, as they sent them." align="center" />
+        <SectionHeading eyebrow="actual messages, unedited" title="What clients say after launch" intro="Four clients, four projects. Their words, as they sent them." align="center" />
         <div className="mt-10 lg:mt-14">
           <Chat />
         </div>

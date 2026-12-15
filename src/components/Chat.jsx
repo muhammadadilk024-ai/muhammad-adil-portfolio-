@@ -1,10 +1,11 @@
 import { useRef } from 'react'
 import { testimonials } from '../data/testimonials.js'
+import { isWithheldUrl } from '../data/withheld.js'
 import { useInView } from './hooks.js'
 
 const domain = (url) => url.replace(/^https?:\/\//, '').replace(/\/$/, '')
 
-/** Client feedback shown as the messages they are: one thread, in their words, each linked to the live site. */
+/** Client feedback shown as the messages they are: one thread, in their words, each linked to the live site when that link is not withheld. */
 export function Chat() {
   const ref = useRef(null)
   useInView(ref)
@@ -19,9 +20,13 @@ export function Chat() {
           </div>
           <p className="ml-4 mt-1.5 text-xs text-mute">
             {item.role}, {item.client}, {item.context},{' '}
-            <a href={item.url} target="_blank" rel="noopener" className="link-inline">
-              {domain(item.url)}
-            </a>
+            {isWithheldUrl(item.url) ? (
+              <span>live link temporarily withheld</span>
+            ) : (
+              <a href={item.url} target="_blank" rel="noopener" className="link-inline">
+                {domain(item.url)}
+              </a>
+            )}
           </p>
         </div>
       ))}
