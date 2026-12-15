@@ -62,10 +62,13 @@ function Build() {
         <div className="mt-10 lg:mt-14">
           <Picker />
         </div>
-        <p className="mt-8 text-base text-mute" data-reveal>
-          Hiring, rather than briefing?{' '}
+        <p className="mt-8 flex flex-wrap gap-x-5 gap-y-3 text-base text-mute" data-reveal>
+          <span>Hiring, rather than briefing?</span>
+          <a href="/hire-full-stack-developer-canada/" className="link-arrow">
+            Hire a full stack developer in Canada
+          </a>
           <a href="/hire-laravel-developer-canada/" className="link-arrow">
-            What it is like to hire a Laravel developer in Canada
+            What it is like to hire a Laravel developer
           </a>
         </p>
       </div>
