@@ -28,6 +28,7 @@ export default defineConfig({
         hireShopify: resolve(root, 'hire-shopify-developer-canada/index.html'),
         hireWordPress: resolve(root, 'hire-wordpress-developer-canada/index.html'),
         hireAI: resolve(root, 'hire-ai-developer-canada/index.html'),
+        hireFullStack: resolve(root, 'hire-full-stack-developer-canada/index.html'),
         privacy: resolve(root, 'privacy/index.html'),
         freeWebsite: resolve(root, 'free-website/index.html'),
         notFound: resolve(root, '404.html'),
