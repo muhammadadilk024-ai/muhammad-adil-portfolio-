@@ -6,6 +6,7 @@ import { HireLinks } from '../components/HireLinks.jsx'
 import { ContactForm } from '../components/ContactForm.jsx'
 import { site } from '../data/site.js'
 import { steps } from '../data/home.js'
+import { WITHHELD_LABEL } from '../data/withheld.js'
 import { graph, ids, person, employer, website, webPage, breadcrumb, faqPage, hireService } from '../seo/schema.js'
 
 const path = '/hire-wordpress-developer-canada/'
@@ -34,31 +35,25 @@ const fit = [
   },
 ]
 
+// Live links to all four are temporarily withheld (see src/data/withheld.js); the cards keep their copy
+// and the SB TraWorld case study link, and the live link returns on its own once the entry is removed there.
 const proof = [
   {
     name: 'SB TraWorld',
     text: 'A travel and pilgrimage platform in English and German: brand, design and a WordPress build with custom coded functionality, with the German pages sitting beside the English ones. The client edits every section in both languages.',
-    href: 'https://sb-traworld.com/',
-    label: 'Open sb-traworld.com',
     study: { href: '/projects/sb-traworld/', label: 'Read the case study' },
   },
   {
     name: 'Fusion Fora',
     text: 'A consulting website for an AI strategy and advisory practice: brand, design, WordPress build and service pages that lead to an advisory call.',
-    href: 'https://fusionfora.com/',
-    label: 'Open fusionfora.com',
   },
   {
     name: 'Paan Express',
     text: 'A restaurant website in Brampton: a menu that reads clearly on a phone, local search structure and a path to visiting or ordering.',
-    href: 'https://paanexpress.com/',
-    label: 'Open paanexpress.com',
   },
   {
     name: 'FAM Humanity',
     text: 'A nonprofit website with a donation flow: mission, healthcare programs and a giving path that is simple enough to finish on a phone.',
-    href: 'https://famhumanity.com/',
-    label: 'Open famhumanity.com',
   },
 ]
 
@@ -114,7 +109,7 @@ export const meta = {
       name: 'WordPress development',
       serviceType: 'WordPress theme and plugin development',
       description:
-        'Custom coded themes and plugins, bilingual sites, WooCommerce and donation flows, and rescues of sites that went wrong. Four live WordPress builds include SB TraWorld.',
+        'Custom coded themes and plugins, bilingual sites, WooCommerce and donation flows, and rescues of sites that went wrong. WordPress builds include SB TraWorld, a bilingual travel platform.',
     }),
     faqPage(faq, path),
   ),
@@ -127,7 +122,7 @@ function HireWordPressPage() {
         crumbs={crumbs}
         eyebrow="WordPress, built by one person"
         title="Hire a WordPress developer in Canada"
-        lead="I build WordPress sites that are quick, easy for your team to edit and written to fit the job rather than assembled from add-ons. Four of them are live right now, including a bilingual travel platform, so you can open the work before you decide."
+        lead="I build WordPress sites that are quick, easy for your team to edit and written to fit the job rather than assembled from add-ons. Four of them are live for clients now, including a bilingual travel platform. Their live links are temporarily withheld while the sites are cleaned up, so this page describes the work instead."
         note="first call is free"
       />
 
@@ -145,7 +140,7 @@ function HireWordPressPage() {
       <section className="section border-t border-line">
         <div className="container-x grid gap-10 lg:grid-cols-12">
           <div className="lg:col-span-4">
-            <SectionHeading eyebrow="proof you can open" title="WordPress sites, live now" />
+            <SectionHeading eyebrow="recent WordPress work" title="Sites I have built for clients" />
           </div>
           <div className="lg:col-span-8">
             <div className="grid gap-4 sm:grid-cols-2">
@@ -153,15 +148,21 @@ function HireWordPressPage() {
                 <article key={item.name} className="sheet p-6" data-reveal>
                   <h3 className="text-xl">{item.name}</h3>
                   <p className="mt-2 text-base text-mute">{item.text}</p>
-                  <p className="mt-4 flex flex-wrap gap-x-4 gap-y-2 text-base">
-                    <a className="link-inline" href={item.href} target="_blank" rel="noopener">{item.label}</a>
-                    {item.study && <a className="link-inline" href={item.study.href}>{item.study.label}</a>}
-                  </p>
+                  <p className="mt-4 text-sm text-mute">{WITHHELD_LABEL.toLowerCase()}</p>
+                  {item.study && (
+                    <p className="mt-3 text-base">
+                      <a className="link-inline" href={item.study.href}>{item.study.label}</a>
+                    </p>
+                  )}
                 </article>
               ))}
             </div>
+            <p className="mt-4 border-l-2 border-leaf pl-4 text-sm text-mute">
+              Live links to all four are temporarily withheld, checked 15 Dec 2026: these client sites are showing injected
+              casino content or placeholder text while they are cleaned up. Each link returns once that site is verified clean.
+            </p>
             <p className="mt-4 text-base text-mute">
-              Those four are the WordPress builds I can point you to today, next to ecommerce work on WooCommerce and
+              Those four are the WordPress builds I have delivered, next to ecommerce work on WooCommerce and
               Laravel and mobile work in Flutter. Nothing here is a stock theme with a logo dropped in.
             </p>
           </div>
@@ -216,7 +217,7 @@ function HireWordPressPage() {
               {[
                 'Muhammad Adil, full stack developer in Canada, working remotely.',
                 'Building since 2021; 20+ client projects shipped, five of them WordPress sites.',
-                'SB TraWorld, a bilingual WordPress platform, is live at sb-traworld.com.',
+                'SB TraWorld, a bilingual WordPress platform built in English and German.',
                 'Developer at Tech Joint Solution in Calgary since 2024; founder of Aatox.',
                 'WordPress, PHP, JavaScript, MySQL, WooCommerce, Laravel and Flutter.',
               ].map((line) => (

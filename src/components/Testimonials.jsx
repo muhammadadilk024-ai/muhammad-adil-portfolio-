@@ -1,4 +1,5 @@
 import { testimonials } from '../data/testimonials.js'
+import { isWithheldUrl } from '../data/withheld.js'
 import { Icon } from './Icons.jsx'
 import { SectionHeading } from './Section.jsx'
 
@@ -17,9 +18,13 @@ export function Testimonials({ id = 'testimonials', eyebrow = 'actual messages, 
                   <span className="hand text-xl text-leaf">{item.person || item.client}</span>
                   <span>{item.role}, {item.client}</span>
                   <span>{item.context}</span>
-                  <a href={item.url} target="_blank" rel="noopener" className="link-arrow text-sm">
-                    Open the site <Icon name="arrow-up-right" className="h-4 w-4" />
-                  </a>
+                  {isWithheldUrl(item.url) ? (
+                    <span className="text-xs">Live link temporarily withheld</span>
+                  ) : (
+                    <a href={item.url} target="_blank" rel="noopener" className="link-arrow text-sm">
+                      Open the site <Icon name="arrow-up-right" className="h-4 w-4" />
+                    </a>
+                  )}
                 </figcaption>
               </figure>
             </li>

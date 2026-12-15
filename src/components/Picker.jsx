@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from 'react'
 import { offers } from '../data/home.js'
+import { isWithheldUrl } from '../data/withheld.js'
 import { Icon } from './Icons.jsx'
 import { finePointer } from './hooks.js'
 
@@ -74,11 +75,18 @@ export function Picker() {
             </ul>
             <div className="mt-6 flex flex-wrap items-center gap-2">
               <span className="hand mr-1 text-xl text-leaf">proof:</span>
-              {offer.proof.map((item) => (
-                <a key={item.href} href={item.href} className="chip" target={isExternal(item.href) ? '_blank' : undefined} rel={isExternal(item.href) ? 'noopener' : undefined}>
-                  {item.name}
-                </a>
-              ))}
+              {offer.proof.map((item) =>
+                isWithheldUrl(item.href) ? (
+                  <span key={item.href} className="chip text-mute" title="Live link temporarily withheld">
+                    {item.name}
+                  </span>
+                ) : (
+                  <a key={item.href} href={item.href} className="chip" target={isExternal(item.href) ? '_blank' : undefined} rel={isExternal(item.href) ? 'noopener' : undefined}>
+                    {item.name}
+                  </a>
+                ),
+              )}
+              {offer.proof.some((item) => isWithheldUrl(item.href)) && <span className="text-xs text-mute">(live link temporarily withheld)</span>}
             </div>
             <div className="mt-5 flex flex-wrap items-center justify-between gap-4 border-t border-line pt-5">
               <p className="text-sm text-mute">{offer.tools.join(', ')}</p>

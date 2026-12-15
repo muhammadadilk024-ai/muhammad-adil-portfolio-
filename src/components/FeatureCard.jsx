@@ -2,9 +2,11 @@ import { Icon } from './Icons.jsx'
 import { ProjectImage } from './ProjectCard.jsx'
 import { PhoneMock } from './PhoneMock.jsx'
 import { AppHero } from './Gallery.jsx'
+import { withheldBySlug, WITHHELD_LABEL } from '../data/withheld.js'
 
 /** Case study teaser used on the projects page. */
 export function FeatureCard({ study, index = 0, wide = false }) {
+  const withheld = withheldBySlug(study.slug)
   const visual = study.shot ? (
     <AppHero shot={study.shot} logo={study.logo} note="say it once, ask any time" tile priority={index === 0} />
   ) : study.mock === 'phone' ? (
@@ -40,10 +42,14 @@ export function FeatureCard({ study, index = 0, wide = false }) {
           <a href={study.path} className="link-arrow">
             Read the case study
           </a>
-          {(study.storeUrl || study.url) && (
-            <a href={study.storeUrl || study.url} target="_blank" rel="noopener" className="link-arrow text-mute">
-              {study.storeUrl ? study.storeLabel : study.urlLabel} <Icon name="arrow-up-right" className="h-4 w-4" />
-            </a>
+          {withheld ? (
+            <span className="text-sm text-mute">{WITHHELD_LABEL.toLowerCase()}</span>
+          ) : (
+            (study.storeUrl || study.url) && (
+              <a href={study.storeUrl || study.url} target="_blank" rel="noopener" className="link-arrow text-mute">
+                {study.storeUrl ? study.storeLabel : study.urlLabel} <Icon name="arrow-up-right" className="h-4 w-4" />
+              </a>
+            )
           )}
         </div>
       </div>

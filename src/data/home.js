@@ -15,7 +15,7 @@ export const heroNotes = [
 
 /** Small true things, one at a time, under the hero. */
 export const facts = [
-  `${ProjectCount} client sites on this page, and every one of them is live right now.`,
+  `${ProjectCount} client projects, each with my exact role and the stack it runs on.`,
   'BC Scrap Cars has 12 city pages, each with its own structured data for local search.',
   'SB TraWorld runs in English and German, and the client can edit every section in both.',
   'Property Movers turns two postcodes into a moving estimate in about a minute.',
@@ -91,5 +91,5 @@ export const steps = [
 /** His own lines, used as pull quotes. */
 export const quotes = [
   { text: 'I design it, build it and ship it myself. No hand offs, no gaps, and I am still around after launch.', by: 'how I work' },
-  { text: 'Every project on this page is live. Open it, click around, judge the work yourself.', by: 'on proof' },
+  { text: 'Every project here was built and shipped. The case studies show how.', by: 'on proof' },
 ]

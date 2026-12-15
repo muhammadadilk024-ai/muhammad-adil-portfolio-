@@ -7,6 +7,7 @@ import { services } from '../data/services.js'
 import { steps } from '../data/home.js'
 import { servicesFaq } from '../data/faq.js'
 import { offer } from '../data/offer.js'
+import { isWithheldUrl } from '../data/withheld.js'
 import { graph, person, employer, website, webPage, breadcrumb, professionalService, faqPage } from '../seo/schema.js'
 
 const path = '/services/'
@@ -56,7 +57,7 @@ function ServicesPage() {
         crumbs={crumbs}
         eyebrow="hire a developer, not an agency"
         title="Hire a Laravel, WordPress or Flutter developer in Canada"
-        lead="You work with one person from the first call to launch. A fixed quote before work starts, your hosting and your code at the end, and live sites you can open before you decide."
+        lead="You work with one person from the first call to launch. A fixed quote before work starts, your hosting and your code at the end, and client work you can read through before you decide."
         note="first call is free"
       />
 
@@ -122,12 +123,21 @@ function ServicesPage() {
                     <ul className="mt-2 flex flex-wrap gap-1.5">
                       {service.proof.map((item) => (
                         <li key={item.href}>
-                          <a href={item.href} className="chip" target={isExternal(item.href) ? '_blank' : undefined} rel={isExternal(item.href) ? 'noopener' : undefined}>
-                            {item.name}
-                          </a>
+                          {isWithheldUrl(item.href) ? (
+                            <span className="chip text-mute" title="Live link temporarily withheld">
+                              {item.name}
+                            </span>
+                          ) : (
+                            <a href={item.href} className="chip" target={isExternal(item.href) ? '_blank' : undefined} rel={isExternal(item.href) ? 'noopener' : undefined}>
+                              {item.name}
+                            </a>
+                          )}
                         </li>
                       ))}
                     </ul>
+                    {service.proof.some((item) => isWithheldUrl(item.href)) && (
+                      <p className="mt-2 text-xs text-mute">Live link temporarily withheld while the client site is cleaned up.</p>
+                    )}
                   </div>
                 </div>
               </div>
