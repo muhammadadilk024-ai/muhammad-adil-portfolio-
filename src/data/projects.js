@@ -68,7 +68,7 @@ export const projects = [
   },
   {
     slug: 'beauty-supply-call',
-    note: 'cart, accounts, reviews',
+    note: 'catalogue, cart, accounts',
     tint: '#d43a5c',
     name: 'Beauty Supply Call',
     url: 'https://beautysupplycall.com/',
@@ -80,9 +80,9 @@ export const projects = [
     width: 1280,
     height: 800,
     summary:
-      'A Laravel ecommerce store for professional beauty and aesthetic equipment: categorised catalogue, cart, customer accounts and product reviews.',
+      'A Laravel ecommerce store for professional beauty and aesthetic equipment: categorised catalogue, cart and customer accounts.',
     role: tjs,
-    delivered: ['Laravel build', 'Product catalogue', 'Cart and accounts', 'Product reviews', 'Launch'],
+    delivered: ['Laravel build', 'Product catalogue', 'Cart and accounts', 'Launch'],
     stack: ['Laravel', 'PHP', 'MySQL'],
   },
   {
