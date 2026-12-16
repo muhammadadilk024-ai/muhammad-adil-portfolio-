@@ -1,7 +1,7 @@
 // Client sites whose live proof link is temporarily withheld, at the founder's direction (15 Dec 2026).
 // Every outbound link to a domain listed here is hidden across the site; names, screenshots, case studies
 // and internal links stay. Re-checked each day; remove an entry once the site is verified clean and the
-// link comes back everywhere by itself.
+// link comes back everywhere by itself. The last two were added on 16 Dec after the deeper proof check.
 export const withheldSites = {
   'bcscrapcars.com': {
     slug: 'bc-scrap-cars',
@@ -32,6 +32,16 @@ export const withheldSites = {
     slug: 'fusionfora',
     reason: 'it is showing demo projects',
     checked: '15 Dec 2026',
+  },
+  'beautysupplycall.com': {
+    slug: 'beauty-supply-call',
+    reason: 'its customer reviews look like template copy and some home page product icons open a login page',
+    checked: '16 Dec 2026',
+  },
+  'medaan.ca': {
+    slug: 'medaan',
+    reason: 'six footer links lead to missing pages',
+    checked: '16 Dec 2026',
   },
 }
 

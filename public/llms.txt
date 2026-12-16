@@ -19,7 +19,7 @@ Contact: adil@muhammadadil.cloud
 - [Hire a Flutter developer in Canada](https://muhammadadil.cloud/hire-flutter-developer-canada/): one codebase for iOS and Android, native Android depth, in-app AI, KnowWhere on Google Play as the proof, FAQ and contact
 - [Hire a Shopify developer in Canada](https://muhammadadil.cloud/hire-shopify-developer-canada/): custom Liquid themes, store and checkout setup, speed, migrations, Gift King (giftking.ca) as the proof, FAQ and contact
 - [Hire a WordPress developer in Canada](https://muhammadadil.cloud/hire-wordpress-developer-canada/): custom coded themes and plugins, bilingual sites, WooCommerce and donation flows, four WordPress builds described on the page (SB TraWorld, Fusion Fora, Paan Express, FAM Humanity; live links temporarily withheld), FAQ and contact
-- [Hire a full stack developer in Canada](https://muhammadadil.cloud/hire-full-stack-developer-canada/): complete web products built end to end by one developer, from the pages a customer uses to the Laravel or PHP backend, database, integrations and launch on your hosting, with Property Movers, Beauty Supply Call and KnowWhere as live proof, FAQ and contact
+- [Hire a full stack developer in Canada](https://muhammadadil.cloud/hire-full-stack-developer-canada/): complete web products built end to end by one developer, from the pages a customer uses to the Laravel or PHP backend, database, integrations and launch on your hosting, with Property Movers and KnowWhere as live proof and Beauty Supply Call described with its live link temporarily withheld, FAQ and contact
 - [Hire an AI developer in Canada](https://muhammadadil.cloud/hire-ai-developer-canada/): voice features, assistants and LLM integrations built into real products, Gemini Live and a backend that keeps the API key on the server, KnowWhere on Google Play as the proof, FAQ and contact
 - [About](https://muhammadadil.cloud/about/): background, timeline, stack, profiles
 - [Free website for local businesses in Canada](https://muhammadadil.cloud/free-website/): the build is free, the first ten businesses pay $40 CAD a month for hosting, domain, maintenance and changes ($65 after that), month to month with no contract, first payment after launch, Canada only, paid by Interac e-transfer
@@ -36,13 +36,13 @@ Contact: adil@muhammadadil.cloud
 
 ## Selected client sites
 
-Twelve client sites. Muhammad Adil was the developer on each one; the work page says whether that was solo or as part of Tech Joint Solution. Live links are temporarily withheld for six sites (BC Scrap Cars, SB TraWorld, Fusion Fora, Paan Express, Lavish Bath, FAM Humanity) while they are cleaned up; the work is described on the projects page and in the case studies.
+Twelve client sites. Muhammad Adil was the developer on each one; the work page says whether that was solo or as part of Tech Joint Solution. Live links are temporarily withheld for eight sites (BC Scrap Cars, SB TraWorld, Fusion Fora, Paan Express, Lavish Bath, FAM Humanity, Beauty Supply Call, Medaan) while they are cleaned up; the work is described on the projects page and in the case studies.
 
 - Gift King, https://giftking.ca/ : Shopify store with a custom theme, two products, a wishlist and checkout through Shop Pay, Apple Pay and cards, shipping across Canada
 - NAASAA, https://naasaa.org/ : custom HTML, CSS and JavaScript site for an independent, non-partisan platform connecting South Asia, its diaspora and North America
 - BC Scrap Cars (live link temporarily withheld): Laravel lead generation site with a multistep quote form, 12 Lower Mainland city pages and local structured data
-- Beauty Supply Call, https://beautysupplycall.com/ : Laravel ecommerce store for professional beauty equipment, with catalogue, cart, accounts and reviews
-- Medaan, https://medaan.ca/ : restaurant site in Calgary with menu categories, online ordering links, directions and Restaurant structured data
+- Beauty Supply Call (live link temporarily withheld): Laravel ecommerce store for professional beauty equipment, with catalogue, cart and customer accounts
+- Medaan (live link temporarily withheld): restaurant site in Calgary with menu categories, online ordering links, directions and Restaurant structured data
 - SB TraWorld (live link temporarily withheld): bilingual English and German WordPress travel platform for Hajj and Umrah packages
 - Property Movers, https://propertymoversuk.com/ : removals site in Crawley, UK, with a 60 second postcode estimate and a WhatsApp handoff
 - Fusion Fora (live link temporarily withheld): WordPress consulting site for AI strategy and advisory

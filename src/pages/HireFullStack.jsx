@@ -6,6 +6,7 @@ import { HireLinks } from '../components/HireLinks.jsx'
 import { ContactForm } from '../components/ContactForm.jsx'
 import { site } from '../data/site.js'
 import { steps } from '../data/home.js'
+import { withheldBySlug, withheldFor, withheldNote } from '../data/withheld.js'
 import { graph, ids, person, employer, website, webPage, breadcrumb, faqPage, hireService } from '../seo/schema.js'
 
 const path = '/hire-full-stack-developer-canada/'
@@ -36,6 +37,7 @@ const fit = [
 
 const proof = [
   {
+    slug: 'property-movers',
     name: 'Property Movers',
     text: 'A removals and clearance site in Crawley, United Kingdom, built independently in custom PHP and JavaScript. Two postcodes become a guide price from £350 using a UK postcode lookup, then a WhatsApp message opens with the reference, route, miles and estimate already written out. Every estimate is saved behind a private admin page.',
     links: [
@@ -44,13 +46,13 @@ const proof = [
     ],
   },
   {
+    slug: 'beauty-supply-call',
     name: 'Beauty Supply Call',
-    text: 'A Laravel ecommerce store for professional beauty and aesthetic equipment: a categorised catalogue, cart, customer accounts and product reviews, running on Laravel, PHP and MySQL. Built as the solo developer at Tech Joint Solution.',
-    links: [
-      { href: 'https://beautysupplycall.com/', label: 'Open beautysupplycall.com', external: true },
-    ],
+    text: 'A Laravel ecommerce store for professional beauty and aesthetic equipment: a categorised catalogue, cart and customer accounts, running on Laravel, PHP and MySQL. Built as the solo developer at Tech Joint Solution.',
+    links: [],
   },
   {
+    slug: 'knowwhere',
     name: 'KnowWhere',
     text: 'My own product, published under Aatox and free on Google Play: a voice first memory app built with Flutter and Kotlin, where the Gemini Live API calls tools that save and find items in an encrypted SQLite database on the phone, behind a Cloudflare Worker that holds the key.',
     links: [
@@ -125,7 +127,7 @@ export const meta = {
       name: 'Full stack development',
       serviceType: 'Full stack web and app development',
       description:
-        'Complete web products built end to end by one developer: pages and forms, Laravel or PHP backends, databases, integrations, mobile apps and launch on your hosting. Property Movers, Beauty Supply Call and KnowWhere are live as the proof.',
+        'Complete web products built end to end by one developer: pages and forms, Laravel or PHP backends, databases, integrations, mobile apps and launch on your hosting. Property Movers and KnowWhere are live as the proof; Beauty Supply Call is described with its live link temporarily withheld.',
     }),
     faqPage(faq, path),
   ),
@@ -156,28 +158,37 @@ function HireFullStackPage() {
       <section className="section border-t border-line">
         <div className="container-x grid gap-10 lg:grid-cols-12">
           <div className="lg:col-span-4">
-            <SectionHeading eyebrow="proof you can open" title="Full stack work, live now" />
+            <SectionHeading eyebrow="proof, not promises" title="Full stack work, start to finish" />
           </div>
           <div className="lg:col-span-8 space-y-4">
-            {proof.map((item) => (
-              <article key={item.name} className="sheet p-6 sm:p-8" data-reveal>
-                <h3 className="text-2xl">{item.name}</h3>
-                <p className="mt-3 text-base text-mute">{item.text}</p>
-                <p className="mt-4 flex flex-wrap gap-x-5 gap-y-2 text-base">
-                  {item.links.map((link) => (
-                    <a
-                      key={link.href}
-                      className="link-inline"
-                      href={link.href}
-                      target={link.external ? '_blank' : undefined}
-                      rel={link.external ? 'noopener' : undefined}
-                    >
-                      {link.label}
-                    </a>
-                  ))}
-                </p>
-              </article>
-            ))}
+            {proof.map((item) => {
+              const itemWithheld = withheldBySlug(item.slug)
+              const links = item.links.filter((link) => !withheldFor(link.href))
+              return (
+                <article key={item.name} className="sheet p-6 sm:p-8" data-reveal>
+                  <h3 className="text-2xl">{item.name}</h3>
+                  <p className="mt-3 text-base text-mute">{item.text}</p>
+                  {links.length > 0 && (
+                    <p className="mt-4 flex flex-wrap gap-x-5 gap-y-2 text-base">
+                      {links.map((link) => (
+                        <a
+                          key={link.href}
+                          className="link-inline"
+                          href={link.href}
+                          target={link.external ? '_blank' : undefined}
+                          rel={link.external ? 'noopener' : undefined}
+                        >
+                          {link.label}
+                        </a>
+                      ))}
+                    </p>
+                  )}
+                  {itemWithheld && (
+                    <p className="mt-4 border-l-2 border-leaf pl-4 text-sm text-mute">{withheldNote(itemWithheld)}</p>
+                  )}
+                </article>
+              )
+            })}
             <p className="text-base text-mute">
               More client builds are on <a className="link-inline" href="/projects/">the projects page</a>. For one stack in
               depth, the other hire pages cover Laravel, WordPress, Shopify, Flutter and AI.
