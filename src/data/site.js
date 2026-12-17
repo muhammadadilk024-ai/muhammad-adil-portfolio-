@@ -15,13 +15,13 @@ export const site = {
   location: 'Canada',
   workMode: 'Remote',
   since: 2021,
-  updated: '2026-12-16',
+  updated: '2026-12-17',
   // Pages changed since then. Schema dateModified reads these; keep public/sitemap.xml lastmod in step.
   pageUpdated: {
-    '/': '2026-12-16',
-    '/projects/': '2026-12-16',
+    '/': '2026-12-17',
+    '/projects/': '2026-12-17',
     '/services/': '2026-12-16',
-    '/about/': '2026-12-15',
+    '/about/': '2026-12-17',
     '/contact/': '2026-12-06',
     '/projects/knowwhere/': '2026-12-07',
     '/projects/bc-scrap-cars/': '2026-12-15',
