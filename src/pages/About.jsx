@@ -57,7 +57,7 @@ const principles = [
   },
   {
     title: 'Honest claims only',
-    text: 'The projects listed here are live and linked. Skills are labelled by where they come from: client work, my own products or foundations.',
+    text: 'The projects listed here were built and shipped, and the ones linked are live right now. Skills are labelled by where they come from: client work, my own products or foundations.',
   },
   {
     title: 'You keep everything',

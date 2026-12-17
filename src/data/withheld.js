@@ -43,6 +43,11 @@ export const withheldSites = {
     reason: 'six footer links lead to missing pages',
     checked: '16 Dec 2026',
   },
+  'naasaa.org': {
+    slug: 'naasaa',
+    reason: 'its contact page, where Get Involved sends visitors, says contact details will be available at launch and gives no way to get in touch',
+    checked: '17 Dec 2026',
+  },
 }
 
 const hostOf = (url) => {

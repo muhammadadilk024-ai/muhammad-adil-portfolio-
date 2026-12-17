@@ -36,10 +36,10 @@ Contact: adil@muhammadadil.cloud
 
 ## Selected client sites
 
-Twelve client sites. Muhammad Adil was the developer on each one; the work page says whether that was solo or as part of Tech Joint Solution. Live links are temporarily withheld for eight sites (BC Scrap Cars, SB TraWorld, Fusion Fora, Paan Express, Lavish Bath, FAM Humanity, Beauty Supply Call, Medaan) while they are cleaned up; the work is described on the projects page and in the case studies.
+Twelve client sites. Muhammad Adil was the developer on each one; the work page says whether that was solo or as part of Tech Joint Solution. Live links are temporarily withheld for nine sites (BC Scrap Cars, SB TraWorld, Fusion Fora, Paan Express, Lavish Bath, FAM Humanity, Beauty Supply Call, Medaan, NAASAA) while they are cleaned up; the work is described on the projects page and in the case studies.
 
 - Gift King, https://giftking.ca/ : Shopify store with a custom theme, two products, a wishlist and checkout through Shop Pay, Apple Pay and cards, shipping across Canada
-- NAASAA, https://naasaa.org/ : custom HTML, CSS and JavaScript site for an independent, non-partisan platform connecting South Asia, its diaspora and North America
+- NAASAA (live link temporarily withheld): custom HTML, CSS and JavaScript site for an independent, non-partisan platform connecting South Asia, its diaspora and North America
 - BC Scrap Cars (live link temporarily withheld): Laravel lead generation site with a multistep quote form, 12 Lower Mainland city pages and local structured data
 - Beauty Supply Call (live link temporarily withheld): Laravel ecommerce store for professional beauty equipment, with catalogue, cart and customer accounts
 - Medaan (live link temporarily withheld): restaurant site in Calgary with menu categories, online ordering links, directions and Restaurant structured data
