@@ -4,7 +4,7 @@
 
 ![Muhammad Adil, full stack and AI developer](public/images/og-card.jpg)
 
-The portfolio of Muhammad Adil, a full stack and AI developer in Canada. Nine pages, prerendered to static HTML,
+The portfolio of Muhammad Adil, a full stack and AI developer in Canada. Eighteen pages, prerendered to static HTML,
 hydrated with React, designed around one offer (web, mobile and AI products built end to end) and one action
 (start a conversation).
 
@@ -12,8 +12,8 @@ hydrated with React, designed around one offer (web, mobile and AI products buil
 
 | URL | Purpose |
 |---|---|
-| `/` | Home: hero with the portrait and sticky note facts, the pile of project prints you flick through (ten live sites and the app), the five offers picker, client messages as a chat thread, the timeline path, how a project goes, FAQ, closing call to action |
-| `/projects/` | Five case studies and twelve live client projects with roles |
+| `/` | Home: hero with the portrait and sticky note facts, the pile of project prints you flick through (twelve client sites and the app), the five offers picker, client messages as a chat thread, the timeline path, how a project goes, FAQ, closing call to action |
+| `/projects/` | Five case studies and twelve client projects with roles |
 | `/projects/knowwhere/`, `/projects/bc-scrap-cars/`, `/projects/sb-traworld/`, `/projects/gift-king/`, `/projects/property-movers/` | Case studies |
 | `/services/` | Five services with proof, process, pricing model, FAQ |
 | `/about/` | Entity page: facts, timeline, principles, stack, profiles |

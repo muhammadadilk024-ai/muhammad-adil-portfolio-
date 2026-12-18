@@ -57,7 +57,7 @@ function Build() {
         <SectionHeading
           eyebrow="pick one, or all five"
           title="One developer. The whole job."
-          intro="Websites, stores, apps, AI, speed. Hover a word, or tap it, to see what that means for you and which live project proves it."
+          intro="Websites, stores, apps, AI, speed. Hover a word, or tap it, to see what that means for you and which project proves it."
         />
         <div className="mt-10 lg:mt-14">
           <Picker />

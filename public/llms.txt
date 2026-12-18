@@ -48,7 +48,7 @@ Twelve client sites. Muhammad Adil was the developer on each one; the work page 
 - Fusion Fora (live link temporarily withheld): WordPress consulting site for AI strategy and advisory
 - Paan Express (live link temporarily withheld): WordPress restaurant site for Brampton with a digital menu and local SEO structure
 - Lavish Bath (live link temporarily withheld): WooCommerce store in Calgary for bath and kitchen products
-- MindCob, https://mindcob.com/ : custom full stack agency site with a CMS and lead capture
+- MindCob, https://mindcob.com/ : agency website with service and location pages and lead capture
 - FAM Humanity (live link temporarily withheld): WordPress charity site with healthcare programs and a donation flow
 
 ## Facts
