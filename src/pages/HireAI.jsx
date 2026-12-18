@@ -143,7 +143,7 @@ function HireAIPage() {
             </article>
             <p className="mt-4 text-base text-mute">
               KnowWhere is my own product. Client work on this site has been mostly web platforms, stores and apps;
-              where a client wanted AI inside one of those, the same pattern applies. The twelve live client sites are on{' '}
+              where a client wanted AI inside one of those, the same pattern applies. The twelve client sites are on{' '}
               <a className="link-inline" href="/projects/">the projects page</a>.
             </p>
           </div>

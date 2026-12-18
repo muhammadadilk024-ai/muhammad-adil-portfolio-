@@ -133,7 +133,7 @@ function HireFlutterPage() {
             </article>
             <p className="mt-4 text-base text-mute">
               Most of my client work so far has been web platforms and stores; KnowWhere is the app I built, published
-              and still maintain, and it is the fairest way to judge the mobile work. The twelve live client sites are on{' '}
+              and still maintain, and it is the fairest way to judge the mobile work. The twelve client sites are on{' '}
               <a className="link-inline" href="/projects/">the projects page</a>.
             </p>
           </div>

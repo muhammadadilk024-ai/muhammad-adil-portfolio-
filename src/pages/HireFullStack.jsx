@@ -237,7 +237,7 @@ function HireFullStackPage() {
             <ul className="mt-6 space-y-3">
               {[
                 'Muhammad Adil, full stack and AI developer in Canada, working remotely.',
-                'Building since 2021: 20+ client projects delivered, across twelve live client sites.',
+                'Building since 2021: 20+ client projects delivered, across twelve client sites.',
                 'Developer at Tech Joint Solution in Calgary since 2024; founder of Aatox.',
                 'KnowWhere, a voice first memory app on Gemini Live, is free on Google Play under Aatox.',
                 'Laravel, PHP, WordPress, WooCommerce, Shopify, MySQL, JavaScript, React, Node.js, Flutter, Kotlin and Gemini APIs.',

@@ -22,9 +22,9 @@ export const meta = {
   title: 'Projects & Case Studies: Laravel, WordPress, Flutter | Muhammad Adil',
   ogTitle: 'Projects and case studies by Muhammad Adil',
   description:
-    `${ProjectCount} live client projects and ${studyWord} case studies by Muhammad Adil: Laravel, Shopify, bilingual WordPress, custom PHP and a Flutter voice app.`,
+    `${ProjectCount} client projects and ${studyWord} case studies by Muhammad Adil: Laravel, Shopify, bilingual WordPress, custom PHP and a Flutter voice app.`,
   schema: graph(
-    webPage({ path, name: 'Projects and case studies by Muhammad Adil', description: 'Live client projects and case studies: Laravel, WordPress, WooCommerce and Flutter work by Muhammad Adil.', type: 'CollectionPage' }),
+    webPage({ path, name: 'Projects and case studies by Muhammad Adil', description: 'Client projects and case studies: Laravel, WordPress, WooCommerce and Flutter work by Muhammad Adil.', type: 'CollectionPage' }),
     itemList(
       [
         ...caseStudies.map((study) => ({ name: `${study.name} case study`, href: `${site.url}${study.path}` })),
@@ -73,7 +73,7 @@ function ProjectsPage() {
         <div className="container-x">
           <SectionHeading
             eyebrow="client work"
-            title={`${ProjectCount} live client projects`}
+            title={`${ProjectCount} client projects`}
             intro="Laravel builds as the solo developer at Tech Joint Solution, and WordPress, WooCommerce and custom builds delivered independently from brand to launch."
           />
           <div className="project-grid mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">

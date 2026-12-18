@@ -122,7 +122,7 @@ function HireWordPressPage() {
         crumbs={crumbs}
         eyebrow="WordPress, built by one person"
         title="Hire a WordPress developer in Canada"
-        lead="I build WordPress sites that are quick, easy for your team to edit and written to fit the job rather than assembled from add-ons. Four of them are live for clients now, including a bilingual travel platform. Their live links are temporarily withheld while the sites are cleaned up, so this page describes the work instead."
+        lead="I build WordPress sites that are quick, easy for your team to edit and written to fit the job rather than assembled from add-ons. I have built four for clients, including a bilingual travel platform. Their live links are temporarily withheld while the sites are cleaned up, so this page describes the work instead."
         note="first call is free"
       />
 

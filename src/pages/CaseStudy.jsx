@@ -16,6 +16,7 @@ const hireLink = {
   'bc-scrap-cars': { label: 'Hire a Laravel developer in Canada', href: '/hire-laravel-developer-canada/' },
   'sb-traworld': { label: 'Hire a WordPress developer in Canada', href: '/hire-wordpress-developer-canada/' },
   'gift-king': { label: 'Hire a Shopify developer in Canada', href: '/hire-shopify-developer-canada/' },
+  'property-movers': { label: 'Hire a full stack developer in Canada', href: '/hire-full-stack-developer-canada/' },
 }
 
 function Facts({ study }) {
